@@ -30,6 +30,12 @@ Longitudinal weekly/monthly memory for the Global Money Flow & Mega-Themes proje
 ### Source access (this run)
 - Unreachable: WhaleWisdom (robots.txt), Citywire (blocked). TradingView stored page stale (14 Dec), unused. etf.com headlines only. Marks/Tepper/Tudor Jones: no remarks found.
 
+### Addendum 2026-12-16 (v2 visual edition)
+- Trackinsight panel added. 1W (to 11 Dec): equity +$65.36B, fixed income +$16.21B; themes cybersecurity +$605M, digital infrastructure +$246M; IT sector +$4.42B; gold +$1.07B; govies IG +$5.72B. 1M (to 14 Dec, user screenshot): equity +$226.2B; themes multiple trends +$4.06B, cybersecurity +$2.75B; IT +$7.61B; silver +$440M; govies IG +$24.08B. Outflow tabs unreachable.
+- New emerging themes: cybersecurity (flow and price confirmed), defence (price-led, flow N/A).
+- All-time highs verified: Nasdaq Composite 27,599.89 (6 Oct); STOXX 600 664.01 and DAX 26,771.88 (12 Nov); Nifty 50 26,373.20 (5 Jan); KOSPI 9,114.55 (22 Jun); TAIEX >=49,712.04 (5 Oct); Hang Seng 33,154.10 (Jan 2018); Nikkei >72,000 (Jun).
+- Movers: Nvidia -50% from peak ($119.22), Oracle +9.8%, Broadcom AI revenue +245%, financials bear market, KOSPI -44.7% from record, Birkenstock -23%, Puma -14.5%.
+
 ### Open gaps to fill next run
 CSI 300 close; TOPIX 1W-1Y; Nifty 500 full periods; DXY returns; prime-brokerage, pension, family-office data; 13F Q/Q deltas; thematic ETF leaders (defence, uranium, power); UBS call; Jefferies GREED & fear; AMFI/SEBI AIF/PMS December.
 

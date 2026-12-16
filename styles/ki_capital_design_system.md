@@ -25,3 +25,10 @@ Reusable spec for every `global flows` HTML report. Reference implementation: `r
 
 ## Tags
 `HARD FLOW` (verified ETF/13F/FII/EPFR flow), `VIEW` (manager or house opinion), `N/A` (not verified). Hard flows and opinions are never mixed in one cell without a tag.
+
+## Visual-first rules (added 16 Dec 2026, v2 edition)
+- Target: a complete read in about 10 minutes. Prefer a chart, bar, heat cell or tag over a sentence; module prose is capped at short headline bullets.
+- Scoreboard columns: Last, all-time high (with date), vs-ATH gap (text plus red bar, scale 0 to 50%), trend word with arrow (rule printed under the table), 1D to 1Y heat cells, one-line catalyst. Unverified ATHs show N/A; derived values are starred.
+- Module 3 charts: US ETF flow diverging bars; Trackinsight 1W and 1M panels (asset class, theme, sector, commodity, fixed income) with global stats; India FII vs DII weekly and monthly grouped bars; small cohort table.
+- Module 4 table carries Flow / Price / Manager conviction dots (0 to 3, analyst judgement). Module 5 adds crowded-trade bars. Module 6 uses target bar charts against the current index level.
+- Module 5B "Movers & News Radar": 12 to 14 cards (move size, one-line cause, source and date), colour-coded up, down or policy and macro.
