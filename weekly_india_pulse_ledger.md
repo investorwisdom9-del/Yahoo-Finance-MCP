@@ -36,3 +36,10 @@ Baseline Edition #1: longitudinal tracking initialized. Deck: reports/2026-12-16
 
 ### Coverage gaps
 - Gate 2 used Mcapital sector medians, not StockScans 6Q/12Q industry earnings. Gate 3 used Sep-2026 quarter shareholding. Concall/interview layer and delivery % not pulled. 16 Dec weekly bar is a partial week.
+
+### Revision v2 (16 Dec 2026, same day)
+- Added: Market cap / GDP = 122% (mcap Rs444.8 lakh cr, 4,166 listed cos; GDP Rs363.6 lakh cr, trailing 4 quarters; 129% on FY26 GDP). KI reference bands are judgement, not a historical percentile.
+- Cap-tier 3Y/5Y (16 Dec): Nifty50 +19.6/+48.8, Nifty500 +25.4/+60.7, Smallcap250 +29.9/+84.3, Microcap250 +34.1/N/A (history from Jan 2022).
+- Stock ideas. Bullish stealth: Info Edge, Apollo Hospitals, Granules, Exide (concall read), SJS, Nephrocare (concall not read). Bearish: BEML, Jyoti CNC, Anand Rathi Wealth, Phoenix Mills, Zensar. Mean-reversion: Brigade, Trident, Texmaco, Campus, Restaurant Brands Asia.
+- Retail & E-com downgraded to WATCHLIST (narrow): Swiggy FII stake -5.1 pt, Eternal extended (P/E 754). Pharma = ACTIONABLE, Auto Components = ACTIONABLE (flag).
+- Gap: StockScans industry 6Q/12Q earnings columns not exposed by tools; stock-level profit YoY and 3Y CAGR used instead.
