@@ -43,3 +43,10 @@ Baseline Edition #1: longitudinal tracking initialized. Deck: reports/2026-12-16
 - Stock ideas. Bullish stealth: Info Edge, Apollo Hospitals, Granules, Exide (concall read), SJS, Nephrocare (concall not read). Bearish: BEML, Jyoti CNC, Anand Rathi Wealth, Phoenix Mills, Zensar. Mean-reversion: Brigade, Trident, Texmaco, Campus, Restaurant Brands Asia.
 - Retail & E-com downgraded to WATCHLIST (narrow): Swiggy FII stake -5.1 pt, Eternal extended (P/E 754). Pharma = ACTIONABLE, Auto Components = ACTIONABLE (flag).
 - Gap: StockScans industry 6Q/12Q earnings columns not exposed by tools; stock-level profit YoY and 3Y CAGR used instead.
+
+## Revision v3 (16 Dec 2026, same day) - final Edition #1
+- Slide count now 7 (user-requested concall sector slide; spec cap is 6).
+- Mcap/GDP unchanged at 122.34% (Mcapital total listed cap 4,44,82,811 cr / MoSPI TTM nominal GDP 3,63,61,056 cr). NSE tools expose no total market cap. MacroMicro world chart blocked by Cloudflare: peers N/A.
+- Gate 2 now uses 12Q industry earnings rank (of 251) read from user's StockScans Market Scans screenshots: Engines #8, Div. Auto Comp. #15, CNC #16, Pharma Form. #22, Hospitals #23, A&D Equip. #28, CRAMS #33, Brokers #47, E-com Food #49, Travel #58, Dept Stores #66, Pvt Banks #70, AMC #133. Rank only, no values; 6Q not provided.
+- Concall ratings (StockScans Concall Scans: Result Quality, Mgmt Sentiment) mapped for 27 of top 100 by mcap (page capped at 1000 rows, then rate-limited). Cautious/Bearish: ABB India (Strong/Cautious), Cummins (Weak/Bearish). Sector tilt: Consumer, Metals, Telecom, Defence, Autos lean bullish; Pharma, Financials neutral; Capital Goods bearish tilt.
+- Still open: remaining 73 concall ratings, peer-country mcap/GDP.
