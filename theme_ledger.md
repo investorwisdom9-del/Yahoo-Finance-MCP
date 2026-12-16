@@ -2,6 +2,40 @@
 
 Longitudinal weekly/monthly memory for the Global Money Flow & Mega-Themes project. Newest entry first. Theme classes are analyst judgement from price and flow data. N/A = not verified.
 
+## 2026-12-16 (global flows run, same-day refresh of week 0)
+**As of:** prices US/Europe 15 Dec close, Asia 16 Dec (Nikkei/TOPIX/KOSPI/TAIEX closes; Nifty, Hang Seng live 07:51 UTC); US ETF flows week to 11 Dec; Europe ETFs Nov; BofA FMS 4-10 Dec; India FII/DII to 15 Dec; 13F period 30 Sep.
+**Regime:** Risk-off with defensive rotation, unchanged from baseline. S&P 500 -5.0% 1W, VIX 25.4, DXY ~105.9 (21-month high 106.11), US 10Y 4.84% (-31bp 1M). Report: reports/2026-12-16-ki-capital-global-flows.html.
+
+### Emerging themes and manager bets (new Module 4)
+- India re-rating (early inflection to emerging): FII +10,764 cr over 5 sessions; Morgan Stanley 15 Dec calls India the consensus underweight, overweight financials/discretionary/industrials.
+- Defensives (healthcare, staples, low-vol): FMS Dec rotation into healthcare/telecom/tech; now crowded (long defensives 21%).
+- Semis de-crowding: long semis 82% (Jul) to 39% (Nov) to 24% (Dec); SOXX +$2.3B dip-buying; Micron 17 Dec is the test.
+- Gold: flows turned (+$1.07B Trackinsight, +$1.6B EPFR) and FMS net 33% say undervalued (record) while price -15.6% 3M.
+- Front-end Treasuries (SGOV +$2.3B); quality/hedge-fund baskets are price-led only (no verified flow).
+
+### Lifecycle changes vs baseline (same-day, no week-on-week yet)
+- Mega: AI/semis kept but weakening; USD confirmed and now #1 crowded (25%); energy (XLE -13.6% 3M, Brent -20.8% 3M) flagged as next Dying candidate.
+- Emerging: India strengthened; defensives intact but crowding; short Treasuries intact; gold re-entry and quality baskets added.
+- Dying: crypto, US financials, precious-metal prices, Korea/Taiwan/Indonesia beta, preferreds/converts (all unchanged).
+
+### Flow snapshot
+- US ETFs +$67.3B (wk to 11 Dec); active equity -$38B (EPFR to 9 Dec). Europe ETFs record Nov inflow (global/US large-cap blend EUR 29.2B).
+- India: FII 5d +10,764 cr, Dec to date +1,557 (Nov +135,884); DII 5d +2,899, Dec +24,033.
+- BofA FMS: cash 3.5%, L/S net exposure lowest since Feb 2009, long USD #1 crowded (25%), 56% expect a hyperscaler capex cut within 6 months.
+- 13F (period 30 Sep, filed 16 Nov): Bridgewater $23.0B/974 lines, Berkshire $304.2B/89; Q/Q changes not computed.
+
+### House views
+- Unchanged from baseline plus: Morgan Stanley India 2027 comeback (15 Dec); Capital Economics: AI boom "has now peaked" (16 Dec).
+
+### Source access (this run)
+- Unreachable: WhaleWisdom (robots.txt), Citywire (blocked). TradingView stored page stale (14 Dec), unused. etf.com headlines only. Marks/Tepper/Tudor Jones: no remarks found.
+
+### Open gaps to fill next run
+CSI 300 close; TOPIX 1W-1Y; Nifty 500 full periods; DXY returns; prime-brokerage, pension, family-office data; 13F Q/Q deltas; thematic ETF leaders (defence, uranium, power); UBS call; Jefferies GREED & fear; AMFI/SEBI AIF/PMS December.
+
+### Inversion watch
+Thesis fails if Micron/AI prints reaccelerate with SOX inflows and S&P recovers its 6 Oct high zone with a falling dollar; India fails if FII 5-day sum turns sustainably negative; defensives fail if XLV/XLP roll over in a rally; bond read changes if 10Y heads to BofA's 5.7% trigger while equities fall.
+
 ## 2026-12-16 (week 0, baseline entry)
 **As of:** prices 15 Dec US close (Asia 16 Dec ~07:26 UTC); US ETF flows week to 11 Dec; India FII/DII to 15 Dec; BofA FMS 4-10 Dec.
 **Regime:** Macro risk-off with defensive rotation. S&P 500 -5.0% 1W, -8.8% 1M; VIX 25.4; Fed hiked 25bp, two more hikes pencilled for 2027; core PPI +0.4% vs +0.2% expected.
