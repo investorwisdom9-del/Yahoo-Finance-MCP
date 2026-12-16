@@ -32,3 +32,11 @@ Reusable spec for every `global flows` HTML report. Reference implementation: `r
 - Module 3 charts: US ETF flow diverging bars; Trackinsight 1W and 1M panels (asset class, theme, sector, commodity, fixed income) with global stats; India FII vs DII weekly and monthly grouped bars; small cohort table.
 - Module 4 table carries Flow / Price / Manager conviction dots (0 to 3, analyst judgement). Module 5 adds crowded-trade bars. Module 6 uses target bar charts against the current index level.
 - Module 5B "Movers & News Radar": 12 to 14 cards (move size, one-line cause, source and date), colour-coded up, down or policy and macro.
+
+
+## Format update (16 Dec 2026, v3): 16:9 landscape slides, no tabs
+- Output is a deck of fixed 1600 x 900 px (16:9) landscape slides stacked vertically, like a PDF. **No page tabs or "All pages" button.** The page scales to fit the window; `@page { size: 1600px 900px; margin: 0 }` with one slide per printed page and a PDF export alongside the HTML (`reports/YYYY-MM-DD-ki-capital-global-flows.pdf`).
+- Seven slides: (1) Module 1 + continent scoreboard with ATH, trend word and arrow; (2) emerging and Asia-Pacific table with COMMENT boxes; (3) Module 3 flow map (US ETF bars, Trackinsight 1W and 1M, India FII/DII bars, cohort table, in/out boxes); (4) Module 4 themes; (5) Module 5 radar plus Movers & News cards; (6) Module 6 verdicts; (7) Module 7 synthesis, range rails, The Inversion, coverage notes.
+- Fonts: base 12.5px, tables 11.5px; each slide has a masthead, a "Page n of 7" meta and a footer; content must stay above the footer (check overflow at 872px).
+- **Nifty 500 is dropped** everywhere; Nifty 50 is the India index.
+- **Emerging and Asia-Pacific table (Module 2B):** country ETFs in USD (1D, 1W, 1M, 3M, 6M, YTD, 1Y) with trend word; rows grouped Asia-Pacific, EMEA, Latin America, Aggregates. Abnormal rule: |1W| >= 8% or |3M| >= 20% gets a row highlight, a "COMMENT" flag and an amber comment box on the right (verified cause, or "cause not verified"). A large positive divergence (for example India) gets a green box.
