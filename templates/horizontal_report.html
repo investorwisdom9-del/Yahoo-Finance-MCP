@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Horizontal Broking Report {{DATE}}</title>
+<meta name="claude:search" content="Two-page A4 landscape broking-house research brief on global equity performance by continent, institutional money flows, theme lifecycle radar and investment bank views. Page toggle buttons switch between pages. Navy and gold masthead with green inflow and red outflow cards; resembles a sell-side macro strategy note.">
+<style>
+@page { size: A4 landscape; margin: 10mm; }
+*{box-sizing:border-box}
+body{margin:0;background:#F8FAFC;color:#1E293B;font:12px/1.4 -apple-system,Segoe UI,Roboto,Arial,sans-serif}
+.bar{max-width:1360px;margin:8px auto;display:flex;gap:6px;justify-content:flex-end}
+.bar button{background:#fff;border:1px solid #E2E8F0;border-radius:4px;padding:4px 10px;cursor:pointer;color:#1E293B}
+.bar button.on{background:#0F172A;color:#fff}
+.page{max-width:1360px;margin:0 auto 18px;padding:12px;background:#F8FAFC;page-break-after:always}
+.mast{background:#0F172A;color:#fff;border-bottom:4px solid #D97706;padding:10px 16px;display:flex;justify-content:space-between;align-items:center;border-radius:4px 4px 0 0}
+.mast h1{margin:0;font-size:19px;letter-spacing:.3px}.mast .sub{font-size:11px;color:#CBD5E1}
+.badge{background:#1E3A8A;color:#fff;padding:5px 12px;border-radius:14px;font-weight:700;font-size:12px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px}
+.grid2{display:grid;grid-template-columns:1.25fr 1fr;gap:10px;margin-top:10px}
+.grid2e{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.card{background:#fff;border:1px solid #E2E8F0;border-radius:4px;padding:9px 11px}
+.card h3{margin:0 0 6px;font-size:12.5px;color:#0F172A;text-transform:uppercase;letter-spacing:.4px;border-bottom:1px solid #E2E8F0;padding-bottom:4px}
+.card ul{margin:0;padding-left:16px}.card li{margin:2px 0}
+table{width:100%;border-collapse:collapse;font-size:11px}
+th{background:#0F172A;color:#fff;text-align:right;padding:3px 5px;font-weight:600}
+th:first-child,td:first-child{text-align:left}
+td{padding:2.5px 5px;text-align:right;border-bottom:1px solid #F1F5F9;font-variant-numeric:tabular-nums}
+td.t{text-align:left}
+tr.grp td{background:#F1F5F9;font-weight:700;color:#1E3A8A;text-align:left;font-size:10.5px}
+.pos{color:#059669}.neg{color:#DC2626}.na{color:#94A3B8}
+.in{background:#ECFDF5;border:1px solid #A7F3D0;border-left:4px solid #059669}
+.out{background:#FEF2F2;border:1px solid #FECACA;border-left:4px solid #DC2626}
+.in h3{color:#059669}.out h3{color:#DC2626}
+.mega{border-top:3px solid #D97706}.emg{border-top:3px solid #059669}.dying{border-top:3px solid #DC2626}
+.small{font-size:10px;color:#64748B}
+.tag{display:inline-block;font-size:9.5px;padding:0 5px;border-radius:3px;margin-left:4px}
+.tag.h{background:#E2E8F0;color:#334155}
+.asof{font-size:10px;color:#64748B;margin-top:6px}
+.syn{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.syn .c{background:#FEF2F2;border-left:4px solid #DC2626;padding:8px 10px}.syn .a{background:#ECFDF5;border-left:4px solid #059669;padding:8px 10px}
+tbody tr:hover{background:#F8FAFC}
+@media print{.bar{display:none}.page{margin:0;max-width:none}}
+</style></head><body>
+<div class="bar"><button id="b0" class="on" onclick="show(0)">Both pages</button><button id="b1" onclick="show(1)">Page 1</button><button id="b2" onclick="show(2)">Page 2</button></div>
+
+<section class="page" id="p1">
+<div class="mast"><div><h1>GLOBAL MACRO &amp; FLOW BRIEF &middot; Horizontal Broking Report</h1>
+<div class="sub">{{DATE}} &middot; Page 1 of 2 &middot; Prices as of 15 Dec US close (Asia 16 Dec ~07:26 UTC) &middot; ETF flows wk to 11 Dec &middot; India flows to 15 Dec</div></div>
+<div class="badge">{{REGIME_BADGE}}</div></div>
+<div class="grid3">
+<div class="card"><h3>Drivers</h3>Hawkish Fed (hiked 25bp last week, two more hikes pencilled for 2027) plus fear that AI spending cannot pay for itself. Core PPI +0.4% vs +0.2% expected (15 Dec). S&amp;P 500 -5.0% in 5 days, VIX 25.4.</div>
+<div class="card"><h3>Smart money</h3>Record <b>+$67.3B</b> into US ETFs (wk to 11 Dec) but mostly dip-buying and fund swaps (VOO in, IVV/SPY/SPYM out). Active equity funds -$38B (BofA/EPFR). FPIs keep buying India directly. Taiwan trusts: record net sell.</div>
+<div class="card"><h3>Consensus vs contrarian</h3>Nine-bank average S&amp;P target ~8,500 for end-2027. BofA FMS: cash 3.5% ("sell signal"), net long/short equity exposure lowest since Feb 2009; long USD most crowded trade.</div>
+</div>
+<div class="grid2">
+<div class="card"><h3>Continent scoreboard (1D to 1Y)</h3><table><thead><tr><th>Index</th><th>Last</th><th>1D</th><th>1W</th><th>1M</th><th>3M</th><th>6M</th><th>1Y</th><th style="text-align:left">Catalyst</th></tr></thead><tbody><!-- {{ROWS}} --></tbody></table>
+<div class="asof">As of: US/Europe 15 Dec close; Asia 1D = 16 Dec session. Source: FMP via Bigdata.com; Tapetide (Nifty 500). N/A = not verified. Data flags: KOSPI 1D +0.59% conflicts with Reuters saying KOSPI led the selloff; re-check.</div></div>
+<div>
+<div class="card in"><h3>Inflows (wk to 11 Dec)</h3><ul>
+<li>VOO +$25.4B, DFAC +$7.2B, IWR +$3.3B, DCOR +$3.3B</li>
+<li>SOXX +$2.3B, SGOV +$2.3B, QQQ +$1.7B, SCHF +$1.5B</li>
+<li>International equity ETFs +$12.8B; China onshore index ETFs +50.3B yuan (5 days)</li>
+<li>India: FPI Nov +INR 1.56 lakh cr; Dec 1-11 +INR 16,743 cr</li></ul></div>
+<div class="card out" style="margin-top:8px"><h3>Outflows</h3><ul>
+<li>Active equity funds -$38B (EPFR, to 9 Dec); US value -$3.8B; financials -$2.1B</li>
+<li>IVV -$13.7B, SPY -$6.1B, SPYM -$5.3B (largely swaps into VOO)</li>
+<li>Bitcoin ETFs 2026 -$6.64B; Ether ETFs 11-week outflow streak (~-$3.4B)</li>
+<li>IG bonds -$19B over 4 weeks (EPFR); Taiwan trusts -TWD 21.4B on 15 Dec</li></ul>
+<div class="small">Full top-10 outflow list not available (3 funds named).</div></div>
+<div class="card" style="margin-top:8px"><h3>Investor cohort flows</h3>
+<table><thead><tr><th>Cohort</th><th style="text-align:left">Latest read</th><th>As of</th></tr></thead><tbody><!-- {{ROWS}} --></tbody></table></div>
+</div></div>
+<div class="grid3">
+<div class="card mega"><h3>🔥 Mega-themes</h3><ul>
+<li><b>AI / semiconductors:</b> still the centre of gravity (crowded long semis; SOXX +$2.3B) but price cracking: XLK -17.3% 3M, KOSPI -25% 3M, TAIEX -19.6% 3M.</li>
+<li><b>US dollar strength:</b> most crowded trade per BofA FMS.</li></ul></div>
+<div class="card emg"><h3>🌱 Emerging themes</h3><ul>
+<li><b>India as "anti-AI" trade:</b> INDA +11.9% 3M, Nifty +10.7% 3M, record Nov FPI inflow.</li>
+<li><b>Defensive / quality:</b> XLV +4.9% 3M, low-vol +7.9% excess 3M.</li>
+<li><b>Short Treasuries</b> (SGOV) and <b>mid-cap growth</b>.</li></ul></div>
+<div class="card dying"><h3>🥀 Dying / fading themes</h3><ul>
+<li><b>Crypto:</b> BTC -49.7% 1Y; ETF outflows.</li>
+<li><b>US banks / financials:</b> KBW in bear market (-21% from Aug peak).</li>
+<li><b>Precious metals:</b> gold -15.7% 3M (BofA: record 33% net see gold undervalued).</li>
+<li><b>Taiwan / Korea tech beta;</b> preferreds and converts; energy -13.6% 3M.</li></ul></div>
+</div>
+<div class="asof">Theme class is analyst judgement from price and flow data. No prior ledger existed, so this run sets the baseline (week 0). Not investment advice.</div>
+</section>
+
+<section class="page" id="p2">
+<div class="mast"><div><h1>GLOBAL MACRO &amp; FLOW BRIEF &middot; House Views &amp; Synthesis</h1>
+<div class="sub">{{DATE}} &middot; Page 2 of 2 &middot; House views 5-{{DATE}} (views, not hard data)</div></div>
+<div class="badge">{{REGIME_BADGE}}</div></div>
+<div class="grid2e">
+<div class="card"><h3>Global &amp; India investment bank house views</h3>
+<table><thead><tr><th>House</th><th style="text-align:left">View</th><th>Date</th></tr></thead><tbody><!-- {{ROWS}} --></tbody></table>
+<div class="small" style="margin-top:4px">Sources: Reuters/FT/Livemint/Business Today/Moneycontrol via Bigdata.com. Nifty reference ~25,753.</div></div>
+<div class="card"><h3>Top fund managers, great investors &amp; traders</h3><ul>
+<li><b>BofA Global FMS (4-10 Dec, 161 managers, $464B):</b> cash 3.5%; L/S net equity exposure lowest since Feb 2009; long USD, long semis, long defensives most crowded. Tail risks: 35% "AI bubble forms", 34% "hyperscaler credit event"; 56% expect a hyperscaler capex cut within 6 months.</li>
+<li><b>Stan Druckenmiller (headline, 18 Nov):</b> "I can't remember a period where I had less clarity about where markets are headed." Full text not read.</li>
+<li><b>Ray Dalio:</b> has called AI "in the early stages of a bubble" (Jan and Aug 2026 articles, not this week).</li>
+<li><b>Howard Marks, David Tepper, Paul Tudor Jones, Indian CIOs:</b> <span class="na">no verified recent remarks found (N/A)</span>.</li>
+<li><b>Taiwan:</b> investment trusts net sold TWD 21.4B on 15 Dec (record), foreigners TWD 9.0B.</li></ul>
+<div class="small" style="margin-top:6px">Opinions are not hard data; recency varies as stated.</div></div>
+</div>
+<div class="card" style="margin-top:10px"><h3>Strategic synthesis: crowded consensus vs asymmetric opportunity</h3>
+<div class="syn"><div class="c"><b>Crowded consensus</b><ul>
+<li>Bull-case 2027 S&amp;P targets (~8,500 average) all rest on a rate-peak and earnings story.</li>
+<li>Long USD and long semis (BofA FMS crowding).</li>
+<li>"India immune" story: FPI pace already slowed (Dec +1,557 cr vs Nov +135,884 cr), DIIs sold into the rally, Nifty still -0.65% over 1Y.</li></ul></div>
+<div class="a"><b>Asymmetric opportunity</b><ul>
+<li>Survey tail risks are AI-centred (35% bubble, 34% credit event), so non-AI beneficiaries and cheap protection look better priced than the consensus bull case.</li>
+<li>Counter-case: long/short funds are already the most defensive since 2009, so a squeeze is plausible if the Fed signals a peak.</li>
+<li>India offers a large foreign-allocation gap (JPM: up to $100B), but depends on crude and rates.</li></ul></div></div>
+<div class="asof">Data gaps: Nifty 500 (full), TOPIX, CSI 300 and DXY unverified; no prime-brokerage, pension or 13F data this run. Not investment advice. Tapetide is not a SEBI-registered research analyst or investment adviser.</div></div>
+</section>
+<script>
+function show(m){var a=document.getElementById('p1'),b=document.getElementById('p2');
+a.style.display=(m==2)?'none':'';b.style.display=(m==1)?'none':'';
+['b0','b1','b2'].forEach(function(i){document.getElementById(i).className=''});
+document.getElementById(m==0?'b0':m==1?'b1':'b2').className='on';}
+</script></body></html>
