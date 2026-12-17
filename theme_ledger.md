@@ -2,6 +2,24 @@
 
 Longitudinal weekly/monthly memory for the Global Money Flow & Mega-Themes project. Newest entry first. Theme classes are analyst judgement from price and flow data. N/A = not verified.
 
+## 2026-12-17 (daily global flows run, day 2)
+**As of:** prices US/Europe 16 Dec close, Asia 17 Dec early session (Nifty 16 Dec close); Trackinsight panel as of 15 Dec (1M view not refreshed); US ETF flows week to 11 Dec (carried); India FII/DII to 16 Dec. Report: reports/2026-12-17-ki-capital-global-flows.html (+ .pdf).
+**Regime:** Still risk-off, but a violent one-day chip squeeze: S&P 500 +1.17% to 6,974 (-10.8% from 6 Oct record), SOX +6%, VIX 23.8 (from 25.4), US 10Y 4.90%, USD at a 21-month high (level N/A).
+
+### Changes vs 16 Dec
+- Semis: bounce came before the Micron test (results 17 Dec after US close). Trigger: Apple-Micron $8.5B memory deal and Xinhua report of Trump-Xi chip cooperation (White House: no change). Nvidia paused four China products. Logged as a MISSED move (we called de-crowding, not a squeeze).
+- Asia: Nikkei and KOSPI flip to Rebound; Taiex +3.8%, EWT +6.3%, EWY +3.5%; 1W still -14% to -18%.
+- India: FIIs bought a third session (+1,984 cr; 5d +9,336) but Nifty -0.9% on PSU banks -4% and IT -3%.
+- Trackinsight (15 Dec): equity +$80.0B (was +$65.4B); cyber +$299M (was +$605M, slowing); IT +$5.12B; govies IG +$6.68B (was +$5.72B); gold fell out of top 3 (precious metals +$13M); YTD +$2.67T, AuM $21.21T.
+- Emerging-market flags: Singapore dropped (3M -19.1%); Taiwan and Korea flagged on 1D rebound; Japan added to the table.
+- New theme (view only): global funds prefer Japan for 2027 (Bloomberg, 17 Dec).
+
+### Lifecycle
+- Mega: AI/semis (two-way now), USD (still crowded), energy (watch). Emerging: India (flows intact, price pressured), defensives, front-end Treasuries, cybersecurity (slowing), Japan (view). Dying: crypto, US financials, metals prices, preferreds/converts, gold flow signal (faded).
+
+### Open gaps
+CSI 300, TOPIX history, DXY level, Trackinsight 1M and outflows, prime-brokerage/pension data, 13F Q/Q, UBS/Jefferies, Citywire/WhaleWisdom (blocked).
+
 ## 2026-12-16 (global flows run, same-day refresh of week 0)
 **As of:** prices US/Europe 15 Dec close, Asia 16 Dec (Nikkei/TOPIX/KOSPI/TAIEX closes; Nifty, Hang Seng live 07:51 UTC); US ETF flows week to 11 Dec; Europe ETFs Nov; BofA FMS 4-10 Dec; India FII/DII to 15 Dec; 13F period 30 Sep.
 **Regime:** Risk-off with defensive rotation, unchanged from baseline. S&P 500 -5.0% 1W, VIX 25.4, DXY ~105.9 (21-month high 106.11), US 10Y 4.84% (-31bp 1M). Report: reports/2026-12-16-ki-capital-global-flows.html.

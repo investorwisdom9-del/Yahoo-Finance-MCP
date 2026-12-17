@@ -14,5 +14,19 @@ Status values: OPEN, RIGHT, WRONG, EARLY, MISSED. Calls are analyst views from v
 | 8 | USD is the most crowded trade; call fails if DXY < 106 breaks | DXY ~105.9; Jan 27 hike ~81.5% priced | DXY cannot hold 106, hike odds fall | 2027-01-27 | OPEN |
 | 9 | Korea/Taiwan tech: capitulation risk, not yet a bottom | EWY 1W -18.7%, EWT 1W -17.6%; foreign and trust selling records | Not set | 2027-01-13 | OPEN |
 
+## 2026-12-17 scoring of 16 Dec calls (no new calls added; Micron check 18 Dec)
+| # | Status on 17 Dec | Note |
+|---|------------------|------|
+| 1 | OPEN | One-day bounce; 5D -3.9%, still -10.8% from record |
+| 2 | OPEN, mixed | FIIs +1,984 cr (3rd day) but Nifty -0.9%, PSU banks -4% |
+| 3 | OPEN | XLV/XLP lagged the bounce; 3M still +5% |
+| 4 | OPEN, slowing | Trackinsight cyber +$299M vs +$605M |
+| 5 | OPEN, tonight | SOX +6% before the Micron print |
+| 6 | WEAKER | Gold out of Trackinsight top 3 (precious metals +$13M) |
+| 7 | SUPPORTED | Govies IG +$6.68B vs +$5.72B |
+| 8 | OPEN | DXY at 21-month high (Liberty Times); level N/A |
+| 9 | OPEN, tested | EWT +6.3%, EWY +3.5%, Taiex +3.8% on 17 Dec; 1W still -14% to -18% |
+
 ## Mistakes logged
 - 2026-12-16: none scored yet (first library entry).
+- 2026-12-17 MISSED: SOX +6%, Taiwan +6%, Korea +3.5% in one session on a policy headline plus a company deal. We called semis "de-crowding, test pending". Lesson: crowded-short chip trades can reverse on headlines before the fundamental test; treat de-crowding as two-way.
