@@ -40,3 +40,8 @@ Reusable spec for every `global flows` HTML report. Reference implementation: `r
 - Fonts: base 12.5px, tables 11.5px; each slide has a masthead, a "Page n of 7" meta and a footer; content must stay above the footer (check overflow at 872px).
 - **Nifty 500 is dropped** everywhere; Nifty 50 is the India index.
 - **Emerging and Asia-Pacific table (Module 2B):** country ETFs in USD (1D, 1W, 1M, 3M, 6M, YTD, 1Y) with trend word; rows grouped Asia-Pacific, EMEA, Latin America, Aggregates. Abnormal rule: |1W| >= 8% or |3M| >= 20% gets a row highlight, a "COMMENT" flag and an amber comment box on the right (verified cause, or "cause not verified"). A large positive divergence (for example India) gets a green box.
+
+## Update 17 Dec 2026: slide cap and portability
+- Maximum 7 slides per report (fewer on thin days); the library scorecard slide counts toward the cap.
+- Deliverables: one self-contained HTML (inline CSS/SVG, system fonts only, no external resources) plus the PDF. No horizontal broking report.
+- The HTML is meant to be pasted into a GitHub website: keep it a single complete document that renders identically standalone; verify via `file://` render of every slide.

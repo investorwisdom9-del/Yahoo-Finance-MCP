@@ -30,3 +30,6 @@ Status values: OPEN, RIGHT, WRONG, EARLY, MISSED. Calls are analyst views from v
 ## Mistakes logged
 - 2026-12-16: none scored yet (first library entry).
 - 2026-12-17 MISSED: SOX +6%, Taiwan +6%, Korea +3.5% in one session on a policy headline plus a company deal. We called semis "de-crowding, test pending". Lesson: crowded-short chip trades can reverse on headlines before the fundamental test; treat de-crowding as two-way.
+
+## Method upgrades
+- 2026-12-17: added factor excess-return chart, NSE participant F&O positioning (FII index futures net short while cash buying) and week-on-week Trackinsight deltas. Revealed: FII cash buying with index-futures hedges; defensives lag chip squeezes. Still missing: DXY level, CSI 300, credit spreads, breadth, Trackinsight 1M/outflows.

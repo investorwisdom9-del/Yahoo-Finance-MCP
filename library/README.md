@@ -13,3 +13,9 @@ Purpose: every dated `global flows` report must differ from the last and build o
 8. Commit library files with the report. No AI co-author trailer.
 
 Grounding rules still apply: no invented numbers, N/A where unverified.
+
+## Standing rules added 17 Dec 2026 (Priyank feedback)
+1. **Max 7 slides**, fewer on thin days (merge or drop slides with little new content; do not pad). The scorecard/library slide counts toward the 7.
+2. **Self-learn every run.** Go past the first layer: look for hidden links, divergences and correlations (flows vs price, FX vs equities, credit vs equity, breadth, positioning). Add at least one new data source or analytical angle per run and log it as a `Method upgrades` line in `library/call_log.md` (what was added, what it revealed, what is still missing). Over time surface patterns, emerging trends and correlations.
+3. **Outputs are only the `global flows` HTML and PDF.** Do not build the separate Horizontal Broking Report.
+4. **The HTML must be one self-contained file** (inline CSS, SVG and minimal JS; no external fonts, scripts, images or CDN) that Priyank can paste into his GitHub website and see render exactly as in the artifact. Verify a standalone render (open the committed file with `file://` in headless Chromium and screenshot every slide) before publishing.
