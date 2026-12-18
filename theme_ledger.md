@@ -2,6 +2,24 @@
 
 Longitudinal weekly/monthly memory for the Global Money Flow & Mega-Themes project. Newest entry first. Theme classes are analyst judgement from price and flow data. N/A = not verified.
 
+## 2026-12-18 (daily global flows run, day 3)
+**As of:** prices US/Europe 17 Dec close, Asia 18 Dec early session (02:06 UTC), Nifty 17 Dec close; India FII/DII to 17 Dec (Tapetide and Mcapital agree); Trackinsight (15 Dec) and US ETF flows (11 Dec) carried, not refreshed (browser tool unavailable). Report: reports/2026-12-18-ki-capital-global-flows.html (+ .pdf), 7 slides.
+**Regime:** Risk-off easing into a squeeze. S&P 500 +3.2% to 7,197 (-7.9% from 6 Oct record, was -10.8%), Nasdaq +4.1%, Nvidia ~+12%, VIX 20.4. But US 10Y 4.99% (+9bp), 2Y 4.81%, dollar on 8th weekly gain (DXY level N/A).
+
+### Changes vs 17 Dec
+- Micron (17 Dec after close): beat and guided above consensus, stock -5% to -8% after hours; Nasdaq futures -0.9%. Call #5 scored MIXED/closed.
+- Central banks: ECB +25bp to 2.75%; BoE held 4.00% by 5-4 (Feb hike possible); BoJ expected 1.5% on 18 Dec (outcome not verified); Fed hiked 9 Dec, Hammack sees several more in 2027.
+- India: FIIs bought a 4th session (+1,473 cr; week +6,267; Dec +6,110) but Nifty -0.03% (4th down day), NSE A/D 0.94.
+- Japan EWJ +3.5% and Poland EPOL +3.1% newly flagged (1D); Australia dropped off flags.
+- Credit calm vs equity hybrids: 3M HYG -3.1%, LQD -1.6%, BKLN -0.6% vs PFF -9.3%, CWB -10.4%, S&P -5.8%. Curve: 2Y 4.81, 5Y 4.82, 10Y 4.99.
+- Correction: 17 Dec index table's last column was headed 1Y but held YTD; fixed.
+
+### Lifecycle
+- Mega: AI/semis (two-way), USD (8 weekly gains), energy (Brent +5.7% 5D). Emerging: India (flow intact, breadth weak), defensives, cybersecurity (carried), Japan/BoJ yen. Dying: crypto (BTC -44% 3M), preferreds/converts, metals, US financials, gold flow signal.
+
+### Open gaps
+CSI 300, TOPIX, DXY level, credit spreads, Trackinsight refresh/1M/outflows, prime-brokerage/pensions, BoJ outcome, UBS/Jefferies, Citywire/WhaleWisdom.
+
 ## 2026-12-17 (daily global flows run, day 2)
 **As of:** prices US/Europe 16 Dec close, Asia 17 Dec early session (Nifty 16 Dec close); Trackinsight panel as of 15 Dec (1M view not refreshed); US ETF flows week to 11 Dec (carried); India FII/DII to 16 Dec. Report: reports/2026-12-17-ki-capital-global-flows.html (+ .pdf).
 **Regime:** Still risk-off, but a violent one-day chip squeeze: S&P 500 +1.17% to 6,974 (-10.8% from 6 Oct record), SOX +6%, VIX 23.8 (from 25.4), US 10Y 4.90%, USD at a 21-month high (level N/A).
