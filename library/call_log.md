@@ -14,6 +14,28 @@ Status values: OPEN, RIGHT, WRONG, EARLY, MISSED. Calls are analyst views from v
 | 8 | USD is the most crowded trade; call fails if DXY < 106 breaks | DXY ~105.9; Jan 27 hike ~81.5% priced | DXY cannot hold 106, hike odds fall | 2027-01-27 | OPEN |
 | 9 | Korea/Taiwan tech: capitulation risk, not yet a bottom | EWY 1W -18.7%, EWT 1W -17.6%; foreign and trust selling records | Not set | 2027-01-13 | OPEN |
 
+## 2026-12-19 scoring and new calls
+| # | Status on 19 Dec | Note |
+|---|------------------|------|
+| 1 | OPEN, fading | S&P -6.6% from record, VIX 17.4; 10Y ~5%, Fed hiking |
+| 2 | OPEN, supported | FII 5 sessions +10,393 cr; INDA 3M +10.2% vs EEM -14.9%; A/D 0.91 |
+| 3 | OPEN | XLP +1.3%, XLV +0.1% vs S&P +1.5% |
+| 4 | OPEN, price ok | Cyber among Friday winners; flows not refreshed |
+| 5 | MIXED, closed | Micron -6.2% after beat; SOX +0.14% after +15.2% in two days |
+| 6 | WEAKER | Gold -16.9% 3M |
+| 7 | OPEN, price weak | 2Y 4.81%, SHY -0.4% 5D |
+| 8 | OPEN, supported | USD/JPY 161.8, EUR/USD -0.5% Fri; DXY level N/A |
+| 9 | SUPPORTED | 17 Dec bounce faded: EWY -2.6%, EWT -2.1% Fri |
+| 10 | AGAINST, early | S&P 7,301 above the 7,197 falsifier |
+| 11 | OPEN, holding | HYG -0.1% 5D |
+| 12 | OPEN, supported | BoJ 7-2 hike, yen fell, USD/JPY 161.8 |
+
+New calls (views, not advice):
+| # | Call | Evidence | Falsifier | Check date | Status |
+|---|------|----------|-----------|------------|--------|
+| 13 | The rally lives or dies by the 10Y | 10Y 4.98%, Williams hawkish, core PCE 23 Dec forecast 3.3% | 10Y closes above 5.10% | 2026-12-31 | OPEN |
+| 14 | India leadership is narrow: FIIs buy, breadth weak | A/D 0.91, 111 lows vs 79 highs, FII +10,393 cr week | Nifty closes above 26,150 with A/D above 1 | 2027-01-02 | OPEN |
+
 ## 2026-12-18 scoring of earlier calls and new calls
 | # | Status on 18 Dec | Note |
 |---|------------------|------|
@@ -49,9 +71,12 @@ New calls (views, not advice):
 
 ## Mistakes logged
 - 2026-12-16: none scored yet (first library entry).
+- 2026-12-19 WRONG so far (call #10): read Micron after-hours drop and -0.9% Nasdaq futures as a fragile-rally signal; Nasdaq rose 1.9%. Lesson: one-name after-hours moves are not a market call; weigh breadth and flow mechanics (tax-loss fade).
+- 2026-12-19 correction: Nasdaq Composite record used earlier (27,599.89) looks too low (ADVFN: >11% above 24,888).
 - 2026-12-18 ERROR (mine): 17 Dec index table last column headed 1Y but held YTD. Fixed in the 18 Dec edition. Lesson: check column headers against the source columns.
 - 2026-12-17 MISSED: SOX +6%, Taiwan +6%, Korea +3.5% in one session on a policy headline plus a company deal. We called semis "de-crowding, test pending". Lesson: crowded-short chip trades can reverse on headlines before the fundamental test; treat de-crowding as two-way.
 
 ## Method upgrades
 - 2026-12-17: added factor excess-return chart, NSE participant F&O positioning (FII index futures net short while cash buying) and week-on-week Trackinsight deltas. Revealed: FII cash buying with index-futures hedges; defensives lag chip squeezes. Still missing: DXY level, CSI 300, credit spreads, breadth, Trackinsight 1M/outflows.
 - 2026-12-18: added credit-vs-equity chart (HYG/LQD/BKLN vs PFF/CWB), yield-curve belly read, second FII/DII source (Mcapital; matches Tapetide on daily and 5-day, Dec month-to-date differs by about 1,100 cr because 3 Dec is missing), NSE breadth (A/D). Revealed: credit calm while equity-like hybrids fell most; FII cash buying with weak breadth. Still missing: DXY level, CSI 300, credit spreads (not ETF prices), Trackinsight refresh/outflows.
+- 2026-12-19: added four-way NSE F&O participant mirror (FII vs client vs DII vs pro), India breadth plus 52-week highs vs lows and India VIX vs US VIX, exact Tapetide-Mcapital reconciliation (gap = missing 3 Dec), CFTC yen positioning (via FXStreet), weekly review chart. Revealed: FIIs short index futures while retail is long; narrow India breadth; leadership rotating from chips to platforms. Data caution: ETF 5D vs local index 5D mismatch for Korea/Taiwan/Japan unreconciled. Still missing: DXY level, CSI 300, credit spreads, Trackinsight refresh.
