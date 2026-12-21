@@ -19,3 +19,10 @@ Grounding rules still apply: no invented numbers, N/A where unverified.
 2. **Self-learn every run.** Go past the first layer: look for hidden links, divergences and correlations (flows vs price, FX vs equities, credit vs equity, breadth, positioning). Add at least one new data source or analytical angle per run and log it as a `Method upgrades` line in `library/call_log.md` (what was added, what it revealed, what is still missing). Over time surface patterns, emerging trends and correlations.
 3. **Outputs are only the `global flows` HTML and PDF.** Do not build the separate Horizontal Broking Report.
 4. **The HTML must be one self-contained file** (inline CSS, SVG and minimal JS; no external fonts, scripts, images or CDN) that Priyank can paste into his GitHub website and see render exactly as in the artifact. Verify a standalone render (open the committed file with `file://` in headless Chromium and screenshot every slide) before publishing.
+
+## Standing rule added 21 Dec 2026 (Priyank): Trackinsight refresh is a mandatory step
+1. Every run, BEFORE building slide 4, pull the live Trackinsight global ETF flows panel (www.trackinsight.com, home "Global ETF flows") for BOTH the 1W and 1M views and, where reachable, the inflow and outflow tabs. Never reuse an earlier run's panel without saying so.
+2. Put the panel's own "as of" date on the slide. If that date is older than the last trading day, state it in the slide and in the chat summary ("Trackinsight not refreshed: <reason>").
+3. If the page cannot be reached or the numbers do not change after toggling, say so in the first line of the reply and ask Priyank for what is needed (for example allowing the host in the environment network settings). Do not silently carry old numbers.
+4. Do not answer the site's investor-type pop-up on Priyank's behalf; read the panel behind it or report that it blocks.
+5. Log the panel date used in `theme_ledger.md` under "As of".
