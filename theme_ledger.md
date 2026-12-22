@@ -2,6 +2,23 @@
 
 Longitudinal weekly/monthly memory for the Global Money Flow & Mega-Themes project. Newest entry first. Theme classes are analyst judgement from price and flow data. N/A = not verified.
 
+## 2026-12-22 (daily run, day 5; US/Europe 21 Dec closes, Asia live 22 Dec)
+**As of:** US/Europe 21 Dec close; Asia, Nifty, commodities live 22 Dec 04:59 UTC; India FII/DII and F&O to 21 Dec (Tapetide only); Trackinsight panel date 15 Dec, checked live 22 Dec 10:30 IST, stale at source and 1M toggle unchanged; US ETF flows 11 Dec (carried). Report: reports/2026-12-22-ki-capital-global-flows.html (+ .pdf), 7 slides.
+**Regime:** Risk-off fading. S&P 7,349 (+5.2% 5D, -6.0% from record), Nasdaq 100 +7.5% 5D, XLK +10.1% 5D, VIX 17.0. US 10Y 5.02% (+16bp 5D), global bonds sold (IGOV -4.1% 5D).
+
+### Changes vs 19 Dec
+- India: FII -9,430 cr on 21 Dec (5-day buying run ended; Dec to date -290), DII +7,655 absorbed 81%, NSE A/D 0.43.
+- Korea/Taiwan fell again early 22 Dec (KOSPI -2.0%, TAIEX -2.3%); cause not verified.
+- Brent +6.3% 5D to $88.40; gold -3.3% 5D; softs spiked (cocoa +10.4% 5D, OJ +9.1%).
+- Trackinsight: source itself still 15 Dec.
+- Flags: Qatar dropped; EWY 5D -8.7% flagged.
+
+### Lifecycle
+- Mega: AI (broad squeeze), USD, energy. Emerging: India (flow cracked), defensives (lagging), cybersecurity (flow stale), Japan. Dying: crypto, US financials, metals, long bonds, preferreds/converts.
+
+### Open gaps
+CSI 300, TOPIX, DXY level, credit spreads, Trackinsight 1M/outflows (site stale), news search (Bigdata credits exhausted), Mcapital cross-check.
+
 ## 2026-12-19 (weekend edition, run day 4; Friday 18 Dec closes)
 **As of:** prices all Friday 18 Dec closes (Asia shut Saturday); India FII/DII and F&O to 18 Dec (Tapetide and Mcapital reconcile exactly once 3 Dec is added); Trackinsight (15 Dec) and US ETF flows (11 Dec) carried. Report: reports/2026-12-19-ki-capital-global-flows.html (+ .pdf), 7 slides.
 **Regime:** Risk-off fading. S&P 500 +1.46% to 7,301 (+3.3% week, best 3-day run since Apr 2025, -6.6% from 6 Oct record), Nasdaq +1.92% (week +5.5%, >11% below record), VIX 17.4 (lowest since 4 Nov). US 10Y 4.98%, 2Y 4.81%, USD/JPY 161.8.

@@ -14,6 +14,30 @@ Status values: OPEN, RIGHT, WRONG, EARLY, MISSED. Calls are analyst views from v
 | 8 | USD is the most crowded trade; call fails if DXY < 106 breaks | DXY ~105.9; Jan 27 hike ~81.5% priced | DXY cannot hold 106, hike odds fall | 2027-01-27 | OPEN |
 | 9 | Korea/Taiwan tech: capitulation risk, not yet a bottom | EWY 1W -18.7%, EWT 1W -17.6%; foreign and trust selling records | Not set | 2027-01-13 | OPEN |
 
+## 2026-12-22 scoring and new calls
+| # | Status on 22 Dec | Note |
+|---|------------------|------|
+| 1 | OPEN, fading | S&P 7,349, -6.0% from record, VIX 17.0; 10Y 5.02% |
+| 2 | OPEN, weaker | FII -9,430 cr 21 Dec; Dec to date -290; A/D 0.43; INDA 3M +8.5% vs EEM -16.4% |
+| 3 | OPEN, lagging | 5D XLP -2.0% vs S&P +4.9%; 3M intact |
+| 4 | OPEN, N/A | no fresh read; Trackinsight stale at source |
+| 5 | MIXED, closed | XLK +10.1% 5D since |
+| 6 | WEAKER | gold $3,616, -3.3% 5D |
+| 7 | OPEN, price weak | 2Y 4.86%, SHY -0.5% 5D |
+| 8 | OPEN, supported | EUR/USD -0.7% 5D, USD/JPY 161.6 |
+| 9 | SUPPORTED | KOSPI -2.0%, TAIEX -2.3% Tue |
+| 10 | AGAINST, early | S&P well above 7,197 |
+| 11 | OPEN, holding | HYG +0.1% 5D |
+| 12 | OPEN, supported | USD/JPY 161.6 |
+| 13 | OPEN, closer | 10Y 5.02%, 8bp from 5.10% |
+| 14 | OPEN, supported | A/D 0.43, FII -9,430 cr |
+
+New calls (views, not advice):
+| # | Call | Evidence | Falsifier | Check date | Status |
+|---|------|----------|-----------|------------|--------|
+| 15 | India re-rating fails if FII 5-day sum < -10,000 cr | FII 5D -778; 21 Dec -9,430 | 5-day sum below -10,000 cr | 2026-12-31 | OPEN |
+| 16 | Tech squeeze is stretched | XLK +10.1% 5D, still -13.5% 3M | XLK closes above 185 (wrong); below 160 within two weeks (right) | 2027-01-05 | OPEN |
+
 ## 2026-12-19 scoring and new calls
 | # | Status on 19 Dec | Note |
 |---|------------------|------|
@@ -76,7 +100,12 @@ New calls (views, not advice):
 - 2026-12-18 ERROR (mine): 17 Dec index table last column headed 1Y but held YTD. Fixed in the 18 Dec edition. Lesson: check column headers against the source columns.
 - 2026-12-17 MISSED: SOX +6%, Taiwan +6%, Korea +3.5% in one session on a policy headline plus a company deal. We called semis "de-crowding, test pending". Lesson: crowded-short chip trades can reverse on headlines before the fundamental test; treat de-crowding as two-way.
 
+## Mistakes (22 Dec addition)
+- 22 Dec: three runs framed the stale Trackinsight panel as our tool gap. Live check shows the site's own panel still says 15 Dec and its 1M toggle does not change it, so staleness is at the source.
+
 ## Method upgrades
 - 2026-12-17: added factor excess-return chart, NSE participant F&O positioning (FII index futures net short while cash buying) and week-on-week Trackinsight deltas. Revealed: FII cash buying with index-futures hedges; defensives lag chip squeezes. Still missing: DXY level, CSI 300, credit spreads, breadth, Trackinsight 1M/outflows.
 - 2026-12-18: added credit-vs-equity chart (HYG/LQD/BKLN vs PFF/CWB), yield-curve belly read, second FII/DII source (Mcapital; matches Tapetide on daily and 5-day, Dec month-to-date differs by about 1,100 cr because 3 Dec is missing), NSE breadth (A/D). Revealed: credit calm while equity-like hybrids fell most; FII cash buying with weak breadth. Still missing: DXY level, CSI 300, credit spreads (not ETF prices), Trackinsight refresh/outflows.
 - 2026-12-19: added four-way NSE F&O participant mirror (FII vs client vs DII vs pro), India breadth plus 52-week highs vs lows and India VIX vs US VIX, exact Tapetide-Mcapital reconciliation (gap = missing 3 Dec), CFTC yen positioning (via FXStreet), weekly review chart. Revealed: FIIs short index futures while retail is long; narrow India breadth; leadership rotating from chips to platforms. Data caution: ETF 5D vs local index 5D mismatch for Korea/Taiwan/Japan unreconciled. Still missing: DXY level, CSI 300, credit spreads, Trackinsight refresh.
+
+- 22 Dec: (1) The laptop built-in browser pane worked unattended at 10:27 IST and showed Trackinsight is stale at source (15 Dec). (2) New angle: yield-curve shape (2s10s +16bp, 5s30s +55bp) and global bond cross-check (IGOV -4.1% 5D). (3) Breadth vs flow divergence (A/D 0.43 vs FII -9,430 cr). (4) Bigdata.com news credits exhausted mid-run; web search gives headlines only, so causes are marked not verified.
