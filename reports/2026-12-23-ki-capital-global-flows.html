@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KI Capital Global Flows Report 23 Dec 2026</title>
+<meta name="claude:search" content="Two-page 16:9 landscape institutional research deck, 23 Dec 2026 daily edition: scorecard of prior calls, continent and emerging-market scoreboards with all-time highs, trend words and abnormal-event comments, ETF and India flow charts, Trackinsight panel, emerging themes, movers and news, bank targets, range rails and a falsification box. Slides scroll vertically.">
+<style>")[0]
+body=src[src.index("H=lambda"):src.index("doc=f'''")]
+exec(pre)
+mast=lambda n,s:''; foot=lambda n:''
+exec(body)
+def clean(s):
+    s=s.replace('</section>','')
+    s=s.replace(' †Nifty 500 to 11 Dec.','').replace(' or Nifty 500 keeps lagging','').replace('TOPIX and Nifty 500 history; ATH for Russell, Dow, Bovespa, CAC, Nifty 500, TOPIX','TOPIX history; ATH for Russell, Dow, Bovespa, CAC, TOPIX')
+    return s
+def secs(p):
+    parts=p.split('<h2>')[1:]
+    return ['<h2>'+clean(x) for x in parts]
+a1=secs(p1); a2=secs(p2); a3=secs(p3)
+M1,M2,M3=a1; M4,M5,M5B=a2; M6,M7=a3
+k='<div class="g12" style="margin-top:6px">'; k2='<div class="g11" style="margin-top:7px">'
+M3a,rest=M3.split(k); M3b,M3c=rest.split(k2)
+M3a=M3a; M3b=k+M3b; M3c=k2+M3c
+
+# ---- EM & Asia-Pacific table ----
+E=[('ASIA-PACIFIC',None),
+('India','INDA',[-0.13,0.00,3.46,11.85,8.06,-1.52,0.24],'up'),
+('China','MCHI',[-0.66,-2.88,-7.40,-13.25,-16.44,-23.59,-24.59],''),
+('Hong Kong','EWH',[-1.91,-6.66,-8.24,-5.83,-3.25,-0.42,-3.91],''),
+('South Korea','EWY',[-3.39,-18.65,-16.51,-32.46,-43.63,22.61,28.55],'ab'),
+('Taiwan','EWT',[-3.01,-17.57,-27.17,-33.51,-33.33,11.63,10.62],'ab'),
+('Singapore','EWS',[-1.67,-5.82,-12.47,-20.34,-8.75,-4.07,-4.83],'ab'),
+('Malaysia','EWM',[0.26,-5.14,-8.33,-12.92,-13.58,-12.32,-11.44],''),
+('Thailand','THD',[-0.41,-4.21,-6.52,-12.21,-13.24,6.50,4.03],''),
+('Indonesia','EIDO',[-1.05,-7.96,-7.26,-23.14,-22.66,-47.43,-47.88],'ab'),
+('Philippines','EPHE',[0.65,-0.79,-2.64,-10.42,-18.09,-14.09,-14.19],''),
+('Australia','EWA',[-1.26,-8.76,-10.79,-10.18,-9.27,-0.92,-1.78],'ab'),
+('New Zealand','ENZL',[0.70,-1.01,-3.50,-2.75,-3.31,-3.46,-4.47],''),
+('EMEA',None),
+('South Africa','EZA',[-0.20,-4.74,-8.92,-14.65,-13.18,-14.51,-15.50],''),
+('Turkey','TUR',[0.39,-4.00,-14.74,-29.13,-31.64,-20.24,-22.20],'ab'),
+('Saudi Arabia','KSA',[-1.65,-5.49,-6.78,-10.29,-12.83,-7.80,-8.80],''),
+('Qatar','QAT',[-0.19,-0.27,4.37,7.04,-0.59,-2.23,-3.21],''),
+('Poland','EPOL',[-1.20,-6.93,-12.96,-14.38,-3.76,9.15,6.99],''),
+('Israel','EIS',[-1.48,-3.84,-2.72,-10.85,-13.72,-0.65,-0.22],''),
+('LATIN AMERICA',None),
+('Brazil','EWZ',[-0.52,-6.42,-10.89,-24.01,-17.12,-9.63,-14.50],'ab'),
+('Mexico','EWW',[-0.79,-5.67,-11.95,-8.27,-12.67,-2.05,-3.65],''),
+('Chile','ECH',[0.99,0.84,-1.74,-10.73,-15.87,-13.54,-10.41],''),
+('Argentina','ARGT',[1.16,1.37,-5.63,-26.35,-29.07,-23.86,-22.63],'ab'),
+('AGGREGATES',None),
+('EM broad','EEM',[-1.60,-6.21,-10.06,-16.68,-21.45,0.15,1.31],''),
+('EM (Vanguard)','VWO',[-1.07,-3.69,-8.00,-12.41,-14.74,-3.52,-3.55],'')]
+SCe=[2,8,12,25,25,30,30]
+er=''
+for e in E:
+    if e[1] is None:
+        er+=f'<tr class="grp"><td colspan="11">{e[0]}</td></tr>'; continue
+    n,t,v,fl=e
+    tw,cl=trend(v[2],v[3])
+    mark={'ab':'<span class="flg ab">⚠ COMMENT</span>','up':'<span class="flg up">◆ DIVERGES</span>'}.get(fl,'')
+    rc={'ab':' class="rab"','up':' class="rup"'}.get(fl,'')
+    er+=f'<tr{rc}><td class="t"><b>{n}</b> <span class="small">{t}</span></td>'+''.join(cell(x,s) for x,s in zip(v,SCe))+f'<td class="t {cl}"><b>{tw}</b></td><td class="t">{mark}</td></tr>'
+emtbl=f'<table class="hm"><thead><tr><th class="t">Market (country ETF, USD)</th><th>1D</th><th>1W</th><th>1M</th><th>3M</th><th>6M</th><th>YTD</th><th>1Y</th><th class="t">Trend</th><th class="t">Flag</th></tr></thead><tbody>{er}</tbody></table>'.replace('<th class="t">Flag</th></tr>','<th class="t">Flag</th></tr>').replace('<td colspan="11">','<td colspan="10">')
+emtbl=emtbl.replace('<th class="t">Market (country ETF, USD)</th><th>1D</th>','<th class="t">Market (country ETF, USD)</th><th>1D</th>')
+cm=[('ab','South Korea · EWY 1W −18.7%, 3M −32.5%','KOSPI broke below 5,000 intraday on 15 Dec (−2.36%); foreigners sold about $2B (KRW 2.8tn); 11 circuit breakers in 2026; banks −7% on 15 Dec; Samsung lost the KRW 1 quadrillion value mark; SK Hynix buyback ~99% done. KOSPI bounced +0.59% on 16 Dec.'),
+('ab','Taiwan · EWT 1W −17.6%, 1M −27.2%','TAIEX opened −3% on 16 Dec and closed +2.1% (V-reversal). Domestic trusts sold a record TWD 21.4B on 15 Dec; foreigners were record sellers for two months to early Dec.'),
+('ab','Turkey · TUR 1M −14.7%, 3M −29.1%','Part is currency: USD/TRY +5.4% in 3M. Local cause of the rest not verified.'),
+('ab','Brazil · EWZ 3M −24.0%','Mostly currency: USD/BRL +12.3% in 3M, while Bovespa itself is −12.4% in 3M (local). EM risk-off.'),
+('ab','Argentina · ARGT 3M −26.4%','Cause not verified.'),
+('ab','Indonesia · EIDO 1W −8.0%, 3M −23.1%, YTD −47%','Cause not verified. USD/IDR +10.3% over 1Y is a drag in dollar terms.'),
+('ab','Singapore · EWS 3M −20.3%','Cause not verified.'),
+('ab','Australia · EWA 1W −8.8%','AUD fell 2.9% in the week, which explains part of it in dollar terms. Local cause not verified.'),
+('up','India · INDA 3M +11.9% vs EEM −16.7%','Positive divergence: FIIs net bought INR 10,764 cr over 5 sessions (to 15 Dec); Morgan Stanley calls India the consensus underweight with FPI positioning at a multi-year low.'),
+('wt','China / Hong Kong · watch, not flagged','November activity data missed; Hang Seng TECH index re-launched on 16 Dec with 50 stocks. MCHI 3M −13.3%, EWH 1W −6.7%.')]
+cmH=''.join(f'<div class="cm {c}"><b>{t}</b><br>{x}</div>' for c,t,x in cm)
+
+css='''
+@page{size:1600px 900px;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:#E5E7EB;color:#111827;font:12.5px/1.38 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{width:1600px;margin:0 auto;transform-origin:top left}
+.sl{width:1600px;height:900px;background:#fff;border:1px solid #D1D5DB;box-shadow:0 1px 6px rgba(15,23,42,.14);padding:16px 26px 12px;margin:0 0 18px;overflow:hidden;position:relative;page-break-after:always;break-after:page}
+.mast{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:3px solid #0B1F3A;padding-bottom:6px;margin-bottom:8px}
+.brand{font-size:11px;letter-spacing:2px;color:#B45309;font-weight:800}
+.mast h1{margin:0;font-size:23px;color:#0B1F3A}
+.mast .meta{text-align:right;font-size:11px;color:#6B7280}.pg{font-weight:700;color:#0B1F3A}
+h2{margin:10px 0 6px;font-size:14.5px;color:#0B1F3A;text-transform:uppercase;letter-spacing:.5px;border-left:4px solid #B45309;padding-left:8px}
+h2 .m{color:#B45309}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.kpi{border:1px solid #D1D5DB;border-top:3px solid #0B1F3A;padding:7px 11px;background:#FAFAFB}
+.kpi .l,.tile .l{font-size:10.5px;text-transform:uppercase;letter-spacing:.6px;color:#6B7280}
+.kpi .v{font-size:18px;font-weight:800;color:#0B1F3A;margin:1px 0}
+.kpi .s,.tile .s{font-size:11.5px;color:#4B5563}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:8px}
+.three div{border-left:3px solid #B45309;padding:4px 10px;background:#F9FAFB;font-size:12.5px}
+.g235{display:grid;grid-template-columns:2.35fr 1fr;gap:14px}
+.g11{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.g12{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px}
+table{width:100%;border-collapse:collapse;font-size:11.5px}
+th{background:#0B1F3A;color:#fff;padding:4px 5px;font-weight:600;text-align:right;white-space:nowrap}
+th.t,td.t{text-align:left}
+td{padding:2.5px 5px;border-bottom:1px solid #E5E7EB;vertical-align:middle}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td.bar{padding:2px 3px;text-align:center}
+td.cat{font-size:10.5px;color:#4B5563}
+tr.grp td{background:#E5E7EB;color:#0B1F3A;font-weight:700;font-size:11px}
+.na{color:#9CA3AF}.hi{color:#047857}.lo{color:#B91C1C}.nt{color:#6B7280}
+.small{font-size:11px;color:#6B7280}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.tile{border:1px solid #E5E7EB;padding:5px 9px;background:#FAFAFB}.tile .v{font-size:17px;font-weight:800;color:#0B1F3A}
+.callout{border:1px solid #D1D5DB;border-left:4px solid #0B1F3A;background:#F9FAFB;padding:7px 12px;margin-top:9px}
+.callout h4,.box h4{margin:0 0 4px;font-size:12px;text-transform:uppercase;letter-spacing:.5px;color:#0B1F3A}
+.callout ul,.box ul{margin:0;padding-left:17px}.callout li,.box li{margin:2px 0}
+.inv{border:1px solid #F59E0B;border-left:5px solid #B45309;background:#FFFBEB}.inv h4{color:#92400E}
+.slate{background:#F1F5F9;border-left-color:#64748B;color:#334155}
+.box{border:1px solid #D1D5DB;padding:7px 11px;background:#fff}
+.inflow{background:#ECFDF5;border-color:#6EE7B7;border-left:4px solid #047857}
+.outflow{background:#FEF2F2;border-color:#FCA5A5;border-left:4px solid #B91C1C}
+.mega{border-top:3px solid #B45309}.emg{border-top:3px solid #047857}.dying{border-top:3px solid #B91C1C}
+.tag{display:inline-block;font-size:9.5px;font-weight:700;padding:0 5px;border-radius:3px;margin-left:3px;vertical-align:1px}
+.t-hard{background:#DBEAFE;color:#1E40AF}.t-view{background:#FEF3C7;color:#92400E}.t-na{background:#E5E7EB;color:#4B5563}
+.cap{font-size:11.5px;font-weight:700;color:#0B1F3A;margin:3px 0}
+.tg{margin-bottom:5px}.tgt{font-size:10px;text-transform:uppercase;color:#6B7280;letter-spacing:.4px}
+.foot{position:absolute;left:26px;right:26px;bottom:8px;border-top:1px solid #D1D5DB;padding-top:4px;font-size:10px;color:#6B7280;display:flex;justify-content:space-between}
+.dots{letter-spacing:1px;color:#B45309;font-size:13px;white-space:nowrap}
+.news{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.nc{border:1px solid #E5E7EB;border-left:4px solid #6B7280;padding:4px 8px;background:#fff;font-size:11px;line-height:1.3}
+.nc.up{border-left-color:#047857}.nc.dn{border-left-color:#B91C1C}.nc.mc{border-left-color:#B45309}
+.nc b.mv{font-size:12.5px}.nc .src{color:#6B7280;font-size:10px}
+.cmg{display:grid;grid-template-columns:1fr 1fr;gap:8px;align-content:start}
+.cm{border:1px solid #F59E0B;border-left:5px solid #B45309;background:#FFFBEB;padding:6px 10px;font-size:11.5px;line-height:1.35}
+.cm b{color:#92400E}
+.cm.up{border-color:#6EE7B7;border-left-color:#047857;background:#ECFDF5}.cm.up b{color:#047857}
+.cm.wt{border-color:#D1D5DB;border-left-color:#64748B;background:#F1F5F9}.cm.wt b{color:#334155}
+tr.rab td{background-image:linear-gradient(#FFFBEB,#FFFBEB)}
+.flg{font-size:10px;font-weight:800;padding:1px 5px;border-radius:3px}
+.flg.ab{background:#FDE68A;color:#92400E}.flg.up{background:#A7F3D0;color:#065F46}
+@media print{body{background:#fff}.wrap{width:1600px;zoom:1!important;transform:none!important}.sl{margin:0;border:none;box-shadow:none}}
+
+.sc td{vertical-align:top}.st{font-size:10px;font-weight:800;padding:1px 6px;border-radius:3px;white-space:nowrap}
+.st.o{background:#E5E7EB;color:#374151}.st.w{background:#FDE68A;color:#92400E}.st.g{background:#A7F3D0;color:#065F46}.st.r{background:#FECACA;color:#991B1B}
+</style></head><body><div class="wrap" id="wrap">
+<section class="sl" id="s1"><div class="mast"><div><div class="brand">KI CAPITAL · GLOBAL FLOWS &amp; EMERGING THEMES</div><h1>India Edition: Institutional Flows &amp; Breadth</h1></div><div class="meta"><span class="pg">Page 1 of 2</span><br>23 Dec 2026 · v3 daily edition · 05:00 UTC · Wednesday<br>India: FII/DII to 22 Dec close; indices live 23 Dec 10:10 IST · India-only short edition</div></div><h2><span class="m">India</span> · Institutional flows: foreign selling for a second session</h2><div class="kpis">
+<div class="kpi"><div class="l">FII net, 22 Dec</div><div class="v lo">−₹2,534 cr</div><div class="s">Second selling day · 21 Dec −9,430 · two-day −11,964</div></div>
+<div class="kpi"><div class="l">DII net, 22 Dec</div><div class="v hi">+₹3,331 cr</div><div class="s">Two days +10,986 cr: domestic money is absorbing</div></div>
+<div class="kpi"><div class="l">Nifty 50</div><div class="v lo">25,465 (−0.38%)</div><div class="s">22 Dec close · live 23 Dec 25,379 (−0.34%) · P/E 20.7 vs 1Y median 20.8</div></div>
+<div class="kpi"><div class="l">NSE breadth, 22 Dec</div><div class="v lo">A/D 0.35</div><div class="s">958 advances, 2,710 declines · was 0.43 on 21 Dec</div></div></div>
+<div class="g12" style="margin-top:8px"><div><div class="cap">FII vs DII daily net, 9–22 Dec (INR crore) <span class="tag t-hard">HARD FLOW</span></div><svg viewBox="0 0 620 166" width="100%" height="166" style="max-width:775.0px"><line x1="20" y1="82.5" x2="620" y2="82.5" stroke="#6B7280"/><rect x="24.0" y="61.9" width="26.5" height="20.6" fill="#0B1F3A"/><text x="37.2" y="59.9" font-size="7" text-anchor="middle" fill="#0B1F3A">+3k</text><rect x="51.5" y="82.5" width="26.5" height="4.0" fill="#B45309"/><text x="64.8" y="94.5" font-size="7" text-anchor="middle" fill="#B45309">-1k</text><text x="50.5" y="160" font-size="8" text-anchor="middle" fill="#374151">9 Dec</text><rect x="83.0" y="52.4" width="26.5" height="30.1" fill="#0B1F3A"/><text x="96.2" y="50.4" font-size="7" text-anchor="middle" fill="#0B1F3A">+5k</text><rect x="110.5" y="58.7" width="26.5" height="23.8" fill="#B45309"/><text x="123.8" y="56.7" font-size="7" text-anchor="middle" fill="#B45309">+4k</text><text x="109.5" y="160" font-size="8" text-anchor="middle" fill="#374151">10 Dec</text><rect x="142.0" y="82.5" width="26.5" height="2.7" fill="#0B1F3A"/><text x="155.2" y="93.2" font-size="7" text-anchor="middle" fill="#0B1F3A">-0k</text><rect x="169.5" y="74.8" width="26.5" height="7.7" fill="#B45309"/><text x="182.8" y="72.8" font-size="7" text-anchor="middle" fill="#B45309">+1k</text><text x="168.5" y="160" font-size="8" text-anchor="middle" fill="#374151">11 Dec</text><rect x="201.0" y="72.0" width="26.5" height="10.5" fill="#0B1F3A"/><text x="214.2" y="70.0" font-size="7" text-anchor="middle" fill="#0B1F3A">+2k</text><rect x="228.5" y="77.6" width="26.5" height="4.9" fill="#B45309"/><text x="241.8" y="75.6" font-size="7" text-anchor="middle" fill="#B45309">+1k</text><text x="227.5" y="160" font-size="8" text-anchor="middle" fill="#374151">14 Dec</text><rect x="260.0" y="76.0" width="26.5" height="6.5" fill="#0B1F3A"/><text x="273.2" y="74.0" font-size="7" text-anchor="middle" fill="#0B1F3A">+1k</text><rect x="287.5" y="82.5" width="26.5" height="15.0" fill="#B45309"/><text x="300.8" y="105.5" font-size="7" text-anchor="middle" fill="#B45309">-2k</text><text x="286.5" y="160" font-size="8" text-anchor="middle" fill="#374151">15 Dec</text><rect x="319.0" y="70.5" width="26.5" height="12.0" fill="#0B1F3A"/><text x="332.2" y="68.5" font-size="7" text-anchor="middle" fill="#0B1F3A">+2k</text><rect x="346.5" y="82.5" width="26.5" height="2.6" fill="#B45309"/><text x="359.8" y="93.1" font-size="7" text-anchor="middle" fill="#B45309">-0k</text><text x="345.5" y="160" font-size="8" text-anchor="middle" fill="#374151">16 Dec</text><rect x="378.0" y="73.6" width="26.5" height="8.9" fill="#0B1F3A"/><text x="391.2" y="71.6" font-size="7" text-anchor="middle" fill="#0B1F3A">+1k</text><rect x="405.5" y="74.3" width="26.5" height="8.2" fill="#B45309"/><text x="418.8" y="72.3" font-size="7" text-anchor="middle" fill="#B45309">+1k</text><text x="404.5" y="160" font-size="8" text-anchor="middle" fill="#374151">17 Dec</text><rect x="437.0" y="57.6" width="26.5" height="24.9" fill="#0B1F3A"/><text x="450.2" y="55.6" font-size="7" text-anchor="middle" fill="#0B1F3A">+4k</text><rect x="464.5" y="82.5" width="26.5" height="1.0" fill="#B45309"/><text x="477.8" y="91.4" font-size="7" text-anchor="middle" fill="#B45309">-0k</text><text x="463.5" y="160" font-size="8" text-anchor="middle" fill="#374151">18 Dec</text><rect x="496.0" y="82.5" width="26.5" height="57.0" fill="#0B1F3A"/><text x="509.2" y="147.5" font-size="7" text-anchor="middle" fill="#0B1F3A">-9k</text><rect x="523.5" y="36.2" width="26.5" height="46.3" fill="#B45309"/><text x="536.8" y="34.2" font-size="7" text-anchor="middle" fill="#B45309">+8k</text><text x="522.5" y="160" font-size="8" text-anchor="middle" fill="#374151">21 Dec</text><rect x="555.0" y="82.5" width="26.5" height="15.3" fill="#0B1F3A"/><text x="568.2" y="105.8" font-size="7" text-anchor="middle" fill="#0B1F3A">-3k</text><rect x="582.5" y="62.4" width="26.5" height="20.1" fill="#B45309"/><text x="595.8" y="60.4" font-size="7" text-anchor="middle" fill="#B45309">+3k</text><text x="581.5" y="160" font-size="8" text-anchor="middle" fill="#374151">22 Dec</text><rect x="24" y="2" width="8" height="8" fill="#0B1F3A"/><text x="36" y="9" font-size="8">FII</text><rect x="62" y="2" width="8" height="8" fill="#B45309"/><text x="74" y="9" font-size="8">DII</text></svg><div class="small">Source: exchanges' provisional figures via Mcapital; 21 Dec also matches Tapetide. Tapetide's free plan ended on 23 Dec, so 22 Dec is single-source (Mcapital).</div></div>
+<div><div class="cap">Totals (₹ crore) <span class="tag t-hard">HARD FLOW</span></div><table><thead><tr><th class="t">Window</th><th>FII net</th><th>DII net</th></tr></thead><tbody>
+<tr><td class="t">22 Dec</td><td>−2,534</td><td>+3,331</td></tr><tr><td class="t">Week (16–22 Dec, 5 sessions)</td><td>−4,381</td><td>+11,759</td></tr><tr><td class="t">Dec to date (15 sessions)*</td><td>−1,728</td><td>+35,774</td></tr><tr><td class="t">2026 YTD</td><td>−314,073</td><td>+679,769</td></tr></tbody></table>
+<div class="small">*Mcapital lacks 3 Dec (FII −1,096): with it, Dec FII ≈ −2,824. Nov FII +135,884 was the record month; 21 Dec was the largest FII sell since 8 Dec.</div>
+<div class="callout"><h4>Read</h4><ul><li>FIIs gave back all of December's buying in two sessions; DIIs bought the dip each time.</li><li>Breadth is worse than flow: 0.35 means most stocks fell, not just large caps.</li></ul></div></div></div><div class="foot"><span>KI Capital Research · Not investment advice · N/A = not verified this run · Tapetide is not a SEBI-registered research analyst</span><span>Page 1 of 2</span></div></section><section class="sl" id="s2"><div class="mast"><div><div class="brand">KI CAPITAL · GLOBAL FLOWS &amp; EMERGING THEMES</div><h1>India Edition: Sectors, Scorecard &amp; Data Status</h1></div><div class="meta"><span class="pg">Page 2 of 2</span><br>23 Dec 2026 · v3 daily edition · 05:00 UTC · Wednesday<br>India: FII/DII to 22 Dec close; indices live 23 Dec 10:10 IST · India-only short edition</div></div><h2><span class="m">India</span> · Sectors, scorecard and data status</h2><div class="g11"><div><div class="cap">Nifty indices, 1D change, live 23 Dec ~10:10 IST (15-min delayed)</div><svg viewBox="0 0 420 162" width="100%" height="162" style="max-width:546.0px"><text x="86" y="11" font-size="9" text-anchor="end" fill="#374151">Pharma</text><rect x="255.0" y="2" width="63.8" height="12" fill="#047857" opacity=".85"/><text x="321.8" y="11" font-size="9" font-weight="700" text-anchor="start" fill="#047857">+0.61%</text><text x="86" y="27" font-size="9" text-anchor="end" fill="#374151">Realty</text><rect x="255.0" y="18" width="59.6" height="12" fill="#047857" opacity=".85"/><text x="317.6" y="27" font-size="9" font-weight="700" text-anchor="start" fill="#047857">+0.57%</text><text x="86" y="43" font-size="9" text-anchor="end" fill="#374151">Smallcap 250</text><rect x="255.0" y="34" width="19.9" height="12" fill="#047857" opacity=".85"/><text x="277.9" y="43" font-size="9" font-weight="700" text-anchor="start" fill="#047857">+0.19%</text><text x="86" y="59" font-size="9" text-anchor="end" fill="#374151">Nifty Bank</text><rect x="208.0" y="50" width="47.0" height="12" fill="#B91C1C" opacity=".85"/><text x="205.0" y="59" font-size="9" font-weight="700" text-anchor="end" fill="#B91C1C">-0.45%</text><text x="86" y="75" font-size="9" text-anchor="end" fill="#374151">Nifty 50</text><rect x="219.5" y="66" width="35.5" height="12" fill="#B91C1C" opacity=".85"/><text x="216.5" y="75" font-size="9" font-weight="700" text-anchor="end" fill="#B91C1C">-0.34%</text><text x="86" y="91" font-size="9" text-anchor="end" fill="#374151">FMCG</text><rect x="218.4" y="82" width="36.6" height="12" fill="#B91C1C" opacity=".85"/><text x="215.4" y="91" font-size="9" font-weight="700" text-anchor="end" fill="#B91C1C">-0.35%</text><text x="86" y="107" font-size="9" text-anchor="end" fill="#374151">Consumption</text><rect x="205.9" y="98" width="49.1" height="12" fill="#B91C1C" opacity=".85"/><text x="202.9" y="107" font-size="9" font-weight="700" text-anchor="end" fill="#B91C1C">-0.47%</text><text x="86" y="123" font-size="9" text-anchor="end" fill="#374151">Services</text><rect x="201.7" y="114" width="53.3" height="12" fill="#B91C1C" opacity=".85"/><text x="198.7" y="123" font-size="9" font-weight="700" text-anchor="end" fill="#B91C1C">-0.51%</text><text x="86" y="139" font-size="9" text-anchor="end" fill="#374151">Defence</text><rect x="162.0" y="130" width="93.0" height="12" fill="#B91C1C" opacity=".85"/><text x="159.0" y="139" font-size="9" font-weight="700" text-anchor="end" fill="#B91C1C">-0.89%</text><text x="86" y="155" font-size="9" text-anchor="end" fill="#374151">IT</text><rect x="140.0" y="146" width="115.0" height="12" fill="#B91C1C" opacity=".85"/><text x="137.0" y="155" font-size="9" font-weight="700" text-anchor="end" fill="#B91C1C">-1.10%</text><line x1="255.0" y1="0" x2="255.0" y2="162" stroke="#6B7280"/></svg><div class="small">Pharma and realty lead; IT −1.1% and defence −0.9% lag. Smallcaps 250 +0.19% vs Nifty 50 −0.34%. Source: Mcapital / NSE index data.</div></div>
+<div><div class="callout" style="border-left-color:#B91C1C;background:#FEF2F2;border-color:#FCA5A5"><h4 style="color:#B91C1C">Data status: why this is a short edition</h4><ul><li><b>Bigdata.com credits are used up</b>: no global prices, news search or ETF flows today.</li><li><b>Tapetide free plan ended</b>: no F&amp;O participant data, no movers scan.</li><li><b>Trackinsight (checked live 23 Dec 10:27 IST): the panel still says "Data as of December 15"</b>; not refreshed. I do not answer its investor-type pop-up.</li><li>Global scoreboard, Module 2B, themes and news are <b>N/A</b> today; the last full edition is 22 Dec.</li></ul></div></div></div>
+<div class="cap" style="margin-top:8px">India calls scored (full list resumes with the global edition)</div><table class="sc"><thead><tr><th class="t" style="width:4%">#</th><th class="t" style="width:30%">Call</th><th class="t" style="width:14%">Status</th><th class="t">What happened since</th><th class="t" style="width:7%">Check</th></tr></thead><tbody><tr><td class="t">2</td><td class="t"><b>India re-rating</b></td><td class="t"><span class="st w">OPEN · weaker</span></td><td class="t">FII −9,430 cr (21 Dec) and −2,534 cr (22 Dec): 2 straight sell sessions, −11,964 cr. Dec to date −1,728 cr (Mcapital, lacks 3 Dec) ≈ −2,824 cr with it.</td><td class="t">13 Jan</td></tr><tr><td class="t">14</td><td class="t"><b>India leadership narrow</b></td><td class="t"><span class="st g">OPEN · supported</span></td><td class="t">NSE A/D 0.35 on 22 Dec (958 up, 2,710 down) after 0.43. Nifty 25,465, below the 26,150 failure line.</td><td class="t">2 Jan</td></tr><tr><td class="t">15</td><td class="t"><b>FII 5-day sum below −10,000 cr by 31 Dec ends the re-rating</b></td><td class="t"><span class="st w">OPEN · closer</span></td><td class="t">FII 5-session sum (16–22 Dec) −4,381 cr; was −778 on 21 Dec. Needs a further −5,600.</td><td class="t">31 Dec</td></tr></tbody></table>
+<div class="callout inv" style="margin-top:6px"><h4>What proves this wrong, next 1–4 weeks</h4><ul><li>The weakening-India view is wrong if FIIs turn net buyers for 3 sessions running and A/D returns above 1.</li><li>#15 triggers if the 5-session FII sum reaches −10,000 cr (now −4,381).</li></ul></div><div class="foot"><span>KI Capital Research · Not investment advice · N/A = not verified this run · Tapetide is not a SEBI-registered research analyst</span><span>Page 2 of 2</span></div></section>
+</div>
+<script>
+function fit(){var w=document.getElementById('wrap');var s=Math.min(1,(window.innerWidth-16)/1600);w.style.transform='scale('+s+')';w.style.marginLeft=Math.max(0,(window.innerWidth-1600*s)/2)+'px';w.style.height=(w.scrollHeight*s)+'px';}
+window.addEventListener('resize',fit);window.addEventListener('load',fit);fit();
+window.addEventListener('beforeprint',function(){var w=document.getElementById('wrap');w.style.transform='none';w.style.marginLeft='0';w.style.height='auto';});
+window.addEventListener('afterprint',fit);
+</script></body></html>

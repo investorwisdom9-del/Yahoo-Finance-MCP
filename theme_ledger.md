@@ -2,6 +2,12 @@
 
 Longitudinal weekly/monthly memory for the Global Money Flow & Mega-Themes project. Newest entry first. Theme classes are analyst judgement from price and flow data. N/A = not verified.
 
+## 2026-12-23 (India-only short edition; global sources unavailable)
+**As of:** India FII/DII to 22 Dec close (Mcapital; 21 Dec matches Tapetide), NSE breadth 22 Dec, Nifty indices live 23 Dec ~10:10 IST. Trackinsight panel date still 15 Dec (checked live 23 Dec, not refreshed). Bigdata.com credits exhausted and Tapetide free plan ended, so no global prices, news or ETF flows. Report: reports/2026-12-23-ki-capital-global-flows.html (+ .pdf), 2 slides.
+- FII -2,534 cr (22 Dec) after -9,430 (21 Dec); DII +3,331 and +7,655. Week -4,381, Dec to date -1,728 (Mcapital; about -2,824 with missing 3 Dec). NSE A/D 0.35. Nifty 25,465 (-0.38%).
+- Calls: #2 weaker, #14 supported, #15 closer (5-session FII sum -4,381 vs -10,000 line).
+- Global scoreboard, Module 2B, themes, news: N/A today. Last full edition 2026-12-22.
+
 ## 2026-12-22 (daily run, day 5; US/Europe 21 Dec closes, Asia live 22 Dec)
 **As of:** US/Europe 21 Dec close; Asia, Nifty, commodities live 22 Dec 04:59 UTC; India FII/DII and F&O to 21 Dec (Tapetide only); Trackinsight panel date 15 Dec, checked live 22 Dec 10:30 IST, stale at source and 1M toggle unchanged; US ETF flows 11 Dec (carried). Report: reports/2026-12-22-ki-capital-global-flows.html (+ .pdf), 7 slides.
 **Regime:** Risk-off fading. S&P 7,349 (+5.2% 5D, -6.0% from record), Nasdaq 100 +7.5% 5D, XLK +10.1% 5D, VIX 17.0. US 10Y 5.02% (+16bp 5D), global bonds sold (IGOV -4.1% 5D).

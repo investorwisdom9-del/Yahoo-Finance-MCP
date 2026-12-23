@@ -14,6 +14,14 @@ Status values: OPEN, RIGHT, WRONG, EARLY, MISSED. Calls are analyst views from v
 | 8 | USD is the most crowded trade; call fails if DXY < 106 breaks | DXY ~105.9; Jan 27 hike ~81.5% priced | DXY cannot hold 106, hike odds fall | 2027-01-27 | OPEN |
 | 9 | Korea/Taiwan tech: capitulation risk, not yet a bottom | EWY 1W -18.7%, EWT 1W -17.6%; foreign and trust selling records | Not set | 2027-01-13 | OPEN |
 
+## 2026-12-23 India-only scoring
+| # | Status on 23 Dec | Note |
+|---|------------------|------|
+| 2 | OPEN, weaker | FII -9,430 and -2,534 cr; Dec -1,728 (Mcapital) |
+| 14 | OPEN, supported | A/D 0.35; Nifty 25,465 |
+| 15 | OPEN, closer | FII 5-session sum -4,381 vs -10,000 line |
+| others | not scored | global data unavailable |
+
 ## 2026-12-22 scoring and new calls
 | # | Status on 22 Dec | Note |
 |---|------------------|------|
@@ -109,3 +117,4 @@ New calls (views, not advice):
 - 2026-12-19: added four-way NSE F&O participant mirror (FII vs client vs DII vs pro), India breadth plus 52-week highs vs lows and India VIX vs US VIX, exact Tapetide-Mcapital reconciliation (gap = missing 3 Dec), CFTC yen positioning (via FXStreet), weekly review chart. Revealed: FIIs short index futures while retail is long; narrow India breadth; leadership rotating from chips to platforms. Data caution: ETF 5D vs local index 5D mismatch for Korea/Taiwan/Japan unreconciled. Still missing: DXY level, CSI 300, credit spreads, Trackinsight refresh.
 
 - 22 Dec: (1) The laptop built-in browser pane worked unattended at 10:27 IST and showed Trackinsight is stale at source (15 Dec). (2) New angle: yield-curve shape (2s10s +16bp, 5s30s +55bp) and global bond cross-check (IGOV -4.1% 5D). (3) Breadth vs flow divergence (A/D 0.43 vs FII -9,430 cr). (4) Bigdata.com news credits exhausted mid-run; web search gives headlines only, so causes are marked not verified.
+- 23 Dec: India-only edition. Data sources lost: Bigdata.com credits exhausted, Tapetide free plan ended (both need restoring for the full global run). New angle: Mcapital as the primary India flow source plus rolling 5-session FII sum for call #15; Mcapital vs Tapetide Dec totals reconcile once 3 Dec is added.
