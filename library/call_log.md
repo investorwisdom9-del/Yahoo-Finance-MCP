@@ -14,6 +14,24 @@ Status values: OPEN, RIGHT, WRONG, EARLY, MISSED. Calls are analyst views from v
 | 8 | USD is the most crowded trade; call fails if DXY < 106 breaks | DXY ~105.9; Jan 27 hike ~81.5% priced | DXY cannot hold 106, hike odds fall | 2027-01-27 | OPEN |
 | 9 | Korea/Taiwan tech: capitulation risk, not yet a bottom | EWY 1W -18.7%, EWT 1W -17.6%; foreign and trust selling records | Not set | 2027-01-13 | OPEN |
 
+## 2026-12-24 scoring and new call
+| # | Status on 24 Dec | Note |
+|---|------------------|------|
+| 1 | OPEN, fading | S&P -5.6% from record; VIX 15.7 |
+| 2 | OPEN, weaker | FII flat 23 Dec; 5-session sum -6,351 |
+| 3 | OPEN, lagging | XLP 5D +0.7% vs S&P +5.8% |
+| 6 | WEAKER | gold 3M -15.4% |
+| 8 | OPEN, on the line | DXY 106.24 |
+| 9 | SUPPORTED | 3M KOSPI -25.3%, TAIEX -20.3% |
+| 10 | WRONG | S&P 7,378 vs 7,197 line at check date |
+| 11 | OPEN, holding | HYG 3M -2.2% vs S&P -4.2% |
+| 12 | OPEN, supported | USD/JPY 161.84 |
+| 13 | OPEN, near | 10Y 5.03% vs 5.10% |
+| 14 | OPEN, mixed | A/D 1.13 on 23 Dec |
+| 15 | OPEN, closer | FII 5-session sum -6,351 |
+| 16 | OPEN | XLK 166.81 |
+New call: #17 Europe leads: DAX 1.7% below record, +6.0% 5D; wrong if DAX closes below 25,500 by 7 Jan.
+
 ## 2026-12-23 India-only scoring
 | # | Status on 23 Dec | Note |
 |---|------------------|------|
@@ -108,6 +126,9 @@ New calls (views, not advice):
 - 2026-12-18 ERROR (mine): 17 Dec index table last column headed 1Y but held YTD. Fixed in the 18 Dec edition. Lesson: check column headers against the source columns.
 - 2026-12-17 MISSED: SOX +6%, Taiwan +6%, Korea +3.5% in one session on a policy headline plus a company deal. We called semis "de-crowding, test pending". Lesson: crowded-short chip trades can reverse on headlines before the fundamental test; treat de-crowding as two-way.
 
+## Mistakes (24 Dec addition)
+- 24 Dec: call #10 WRONG at its check date. Earlier carried ATHs replaced by computed closing highs (FTSE record 10,978, not >=10,916).
+
 ## Mistakes (22 Dec addition)
 - 22 Dec: three runs framed the stale Trackinsight panel as our tool gap. Live check shows the site's own panel still says 15 Dec and its 1M toggle does not change it, so staleness is at the source.
 
@@ -118,3 +139,4 @@ New calls (views, not advice):
 
 - 22 Dec: (1) The laptop built-in browser pane worked unattended at 10:27 IST and showed Trackinsight is stale at source (15 Dec). (2) New angle: yield-curve shape (2s10s +16bp, 5s30s +55bp) and global bond cross-check (IGOV -4.1% 5D). (3) Breadth vs flow divergence (A/D 0.43 vs FII -9,430 cr). (4) Bigdata.com news credits exhausted mid-run; web search gives headlines only, so causes are marked not verified.
 - 23 Dec: India-only edition. Data sources lost: Bigdata.com credits exhausted, Tapetide free plan ended (both need restoring for the full global run). New angle: Mcapital as the primary India flow source plus rolling 5-session FII sum for call #15; Mcapital vs Tapetide Dec totals reconcile once 3 Dec is added.
+- 24 Dec: Yahoo Finance chart data (query1.finance.yahoo.com, free, no key) became the primary price source after Bigdata.com credits and the Tapetide free plan ran out. Gains: DXY level (106.24), computed closing-high ATHs over 10y, S&P cross-checked to FMP to the cent. Gaps: no TOPIX, CSI 300 (short history), no 2Y yield, futures bars can be partial or roll-affected. Scripts in library/tools/yahoo_fetch.py and yahoo_calc.py. No browser available, so Trackinsight not refreshed.

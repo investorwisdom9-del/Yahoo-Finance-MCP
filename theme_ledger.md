@@ -2,6 +2,23 @@
 
 Longitudinal weekly/monthly memory for the Global Money Flow & Mega-Themes project. Newest entry first. Theme classes are analyst judgement from price and flow data. N/A = not verified.
 
+## 2026-12-24 (daily run, day 6; US/Europe 23 Dec closes, Asia and futures live 24 Dec)
+**As of:** prices Yahoo Finance chart data (new primary source: US/Europe 23 Dec close; Asia, Nifty, futures live 24 Dec ~04:57 UTC); India FII/DII to 23 Dec (Mcapital), NSE breadth 23 Dec; Trackinsight NOT refreshed (no browser; panel last seen 15 Dec); US ETF flows 11 Dec (carried). Report: reports/2026-12-24-ki-capital-global-flows.html (+ .pdf), 7 slides.
+**Regime:** Risk-off fading. S&P 7,378 (+5.8% 5D, -5.6% from 6 Oct closing record 7,819), Nasdaq 100 -10.8% from record, VIX 15.7. 10Y 5.03% (+13bp 5D), DXY 106.24 (first verified level).
+
+### Changes vs 22 Dec
+- Europe now leads: DAX +6.0% 5D (1.7% below record), FTSE 0.6% below 9 Dec record, STOXX 600 1.1% below.
+- India: FII +14 cr on 23 Dec after -9,430 and -2,534; NSE A/D 1.13 (from 0.35). Dec to date FII about -2,810.
+- Korea/Taiwan bounced Wed (TAIEX +2.1%, KOSPI +0.4% live).
+- Call #10 scored WRONG (check date 24 Dec).
+- Data: ATHs now computed closing highs; FTSE record corrected to 10,978 (9 Dec).
+
+### Lifecycle
+- Mega: AI (broad squeeze), USD, energy. Emerging: Europe, India (paused), defensives (lagging). Dying: crypto, metals, long bonds, preferreds/converts.
+
+### Open gaps
+Trackinsight refresh (needs a connected browser), TOPIX, CSI 300, 2Y yield, credit spreads, news causes, F&O participant data.
+
 ## 2026-12-23 (India-only short edition; global sources unavailable)
 **As of:** India FII/DII to 22 Dec close (Mcapital; 21 Dec matches Tapetide), NSE breadth 22 Dec, Nifty indices live 23 Dec ~10:10 IST. Trackinsight panel date still 15 Dec (checked live 23 Dec, not refreshed). Bigdata.com credits exhausted and Tapetide free plan ended, so no global prices, news or ETF flows. Report: reports/2026-12-23-ki-capital-global-flows.html (+ .pdf), 2 slides.
 - FII -2,534 cr (22 Dec) after -9,430 (21 Dec); DII +3,331 and +7,655. Week -4,381, Dec to date -1,728 (Mcapital; about -2,824 with missing 3 Dec). NSE A/D 0.35. Nifty 25,465 (-0.38%).
