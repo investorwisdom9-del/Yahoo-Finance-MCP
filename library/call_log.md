@@ -14,6 +14,15 @@ Status values: OPEN, RIGHT, WRONG, EARLY, MISSED. Calls are analyst views from v
 | 8 | USD is the most crowded trade; call fails if DXY < 106 breaks | DXY ~105.9; Jan 27 hike ~81.5% priced | DXY cannot hold 106, hike odds fall | 2027-01-27 | OPEN |
 | 9 | Korea/Taiwan tech: capitulation risk, not yet a bottom | EWY 1W -18.7%, EWT 1W -17.6%; foreign and trust selling records | Not set | 2027-01-13 | OPEN |
 
+## 2026-12-25 partial scoring (holiday)
+| # | Status on 25 Dec | Note |
+|---|------------------|------|
+| 2 | OPEN, weaker | FII -1,855 cr 24 Dec |
+| 8 | OPEN, on the line | DXY 106.06 |
+| 13 | OPEN, near | 10Y 5.03% |
+| 14 | OPEN, supported | A/D 0.64 |
+| 15 | OPEN, closer | FII 5-session sum -9,679 cr vs -10,000 line |
+
 ## 2026-12-24 scoring and new call
 | # | Status on 24 Dec | Note |
 |---|------------------|------|
@@ -140,3 +149,4 @@ New calls (views, not advice):
 - 22 Dec: (1) The laptop built-in browser pane worked unattended at 10:27 IST and showed Trackinsight is stale at source (15 Dec). (2) New angle: yield-curve shape (2s10s +16bp, 5s30s +55bp) and global bond cross-check (IGOV -4.1% 5D). (3) Breadth vs flow divergence (A/D 0.43 vs FII -9,430 cr). (4) Bigdata.com news credits exhausted mid-run; web search gives headlines only, so causes are marked not verified.
 - 23 Dec: India-only edition. Data sources lost: Bigdata.com credits exhausted, Tapetide free plan ended (both need restoring for the full global run). New angle: Mcapital as the primary India flow source plus rolling 5-session FII sum for call #15; Mcapital vs Tapetide Dec totals reconcile once 3 Dec is added.
 - 24 Dec: Yahoo Finance chart data (query1.finance.yahoo.com, free, no key) became the primary price source after Bigdata.com credits and the Tapetide free plan ran out. Gains: DXY level (106.24), computed closing-high ATHs over 10y, S&P cross-checked to FMP to the cent. Gaps: no TOPIX, CSI 300 (short history), no 2Y yield, futures bars can be partial or roll-affected. Scripts in library/tools/yahoo_fetch.py and yahoo_calc.py. No browser available, so Trackinsight not refreshed.
+- 25 Dec: holiday-thin 2-slide edition. Angle: rolling 5-session FII sum tracked against the call-#15 line (-9,679 vs -10,000). Trackinsight still unrefreshed (no browser).

@@ -2,6 +2,12 @@
 
 Longitudinal weekly/monthly memory for the Global Money Flow & Mega-Themes project. Newest entry first. Theme classes are analyst judgement from price and flow data. N/A = not verified.
 
+## 2026-12-25 (holiday-thin edition, 2 slides; 24 Dec closes)
+**As of:** Yahoo Finance prices (US/Europe/India 24 Dec close, US half day; DAX last bar 23 Dec; Nikkei, crypto live 25 Dec); India FII/DII to 24 Dec (Mcapital), NSE breadth 24 Dec; Trackinsight NOT refreshed (no browser; last seen 15 Dec). Report: reports/2026-12-25-ki-capital-global-flows.html (+ .pdf).
+- S&P 7,431 (-5.0% from record), VIX 14.8, 10Y 5.03%, DXY 106.06 (0.06 above the call-#8 line).
+- India: FII -1,855 cr, DII +2,211; NSE A/D 0.64; Nifty 25,280 (-0.96%). FII 5-session sum (18-24 Dec) -9,679 cr, only 321 from call #15 line (-10,000).
+- Skipped today (no new bars/sources): Module 2B, themes, news radar, flow maps.
+
 ## 2026-12-24 (daily run, day 6; US/Europe 23 Dec closes, Asia and futures live 24 Dec)
 **As of:** prices Yahoo Finance chart data (new primary source: US/Europe 23 Dec close; Asia, Nifty, futures live 24 Dec ~04:57 UTC); India FII/DII to 23 Dec (Mcapital), NSE breadth 23 Dec; Trackinsight NOT refreshed (no browser; panel last seen 15 Dec); US ETF flows 11 Dec (carried). Report: reports/2026-12-24-ki-capital-global-flows.html (+ .pdf), 7 slides.
 **Regime:** Risk-off fading. S&P 7,378 (+5.8% 5D, -5.6% from 6 Oct closing record 7,819), Nasdaq 100 -10.8% from record, VIX 15.7. 10Y 5.03% (+13bp 5D), DXY 106.24 (first verified level).
