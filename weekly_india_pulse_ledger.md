@@ -2,6 +2,45 @@
 
 Longitudinal memory for the KI Capital "Report" pipeline. Newest edition first. Source: StockScans Market Dashboard/Scans, NSE bhavcopy MCP, Tapetide, TipSheet, Mcapital. N/A = not verified.
 
+## Edition #3: 2027-01-01
+Deck: reports/2027-01-01-ki-capital-weekly-pulse.html (+ .pdf). All 251 industries: reports/2027-01-01-industry-rs-251.csv (from the user's StockScans Market Scans **3M** RS screenshots, de-duplicated by rank; Ed.#2 was the 6M grid, so level comparisons are directional only).
+
+**Verdict:** CAUTION / defensive, firmer. Breadth broke lower into year-end; lean on auto components, bearings, healthcare; do not chase the 31 Dec to 1 Jan bounce until it holds a week.
+
+### Metrics (1 Jan 2027 close unless noted)
+- Nifty 50 25,275.5 (1W -0.0%, 3.3% below window high, 1.8% below 18 Dec). Nifty 500 23,613.1. Smallcap250 17,650.0. Microcap250 24,334.6.
+- % above EMA 20/50/100/200D: 31.7 / 30.7 / 33.3 / 37.0 (1W ago 30.2 / 32.9 / 35.1 / 39.1; 18 Dec 39.9 / 40.5 / 41.3 / 44.4).
+- Within 5% of 52W high/low: 139 / 251 (1W ago 146 / 252; 18 Dec 192 / 223). Up 4% / Down 4% weekly sum 366 / 509 (0.7:1); 1 Jan single day 117 / 34 (3.4:1). NSE A/D: 28 Dec 0.59, 29 Dec 0.65, 30 Dec 0.28 (801 up / 2,884 down), 31 Dec 1.80, 1 Jan 1.66.
+- Industries (251, 3M grid): Outperforming 9, Accumulating 21, Consolidating 35, Underperforming 186 (3.6% / 74.1%). Indexes (56): 3 / 7 / 24 / 22; the 3 Outperforming are Nifty Healthcare 79.8, Nifty Pharma 78.0, Nifty MidSmall Healthcare 76.1.
+- Cap-tier (1 Jan): Nifty50 1W -0.0 1M -2.4 3M +12.7 6M +5.3 1Y -3.3 3Y +16.3 5Y +45.6; Nifty500 -0.2/-2.6/+8.0/+2.2/-1.2/+21.3/+57.5; Smallcap250 -1.3/-2.5/+0.3/-0.9/+5.9/+24.9/+79.4; Microcap250 -1.2/-3.5/-6.1/-3.4/+7.7/+28.9/N/A. Micro minus Nifty 3M -18.8.
+- Mcap/GDP 140.55% (STRETCHED). Mcap Rs 5,11,04,450 cr (Mcapital, 5,747 listed cos incl. SME; Mainboard only 508.77 lakh cr) / GDP Rs 3,63,61,056 cr (same 4 quarters as Ed.#2; MoSPI re-verified; next print ~end-Feb). Ex Jio Platforms (12.61 lakh cr) and NSE (6.37 lakh cr), both new mega-listings of unclear base-date status: 135.33%. Ed.#2 131.82%.
+- FII 5 sessions (28 Dec-1 Jan) +6,469 cr; 21-24 Dec -13,805 cr; Dec +3,584 cr; Nov +135,884 cr; calendar 2026 -309k cr. DII 5 sessions +10 cr; Dec +39,372 cr; calendar 2026 +683k cr. India VIX 13.28 (+4.9% WoW). MTF book Rs1.54 lakh cr (16 Dec, latest published). Nifty500 P/E 22.5 (18 Dec). US10Y 5.20%, Brent $90.26, USDINR 93.55 (ed.#2: 4.97 / 87.05 / 92.31).
+- Weekly >20D EMA history continues: 4 Dec 48.1, 11 Dec 43.8, 18 Dec 39.9, 25 Dec 30.2, 1 Jan 31.7. Near-52W lows weekly: 18 Dec 223, 25 Dec 252, 1 Jan 251. Near-52W highs: 192, 146, 139. >200D: 44.4, 39.1, 37.0.
+
+### Signals
+1 Stealth rotation: ROTATING (9 industries with 1M RS +20 or more: Engineering Light General +42, Services Others +36, Mattress +35, E-Com Food +31, REITs +28, Infra/RE InvITs +25, Glass lining +24, Compressors +21, Amusement Parks +20; 6 of 9 have falling 3M RS). Earnings leg N/A (no 12Q view).
+2 Thrust: NO (0.7:1 weekly; 1 Jan single day 3.4:1 after 30 Dec washout; >200D 37.0).
+3 52W regime flip: NOT TRIGGERED strictly (lows -0.4% WoW) but LOW-SIDE persists (251 vs 139 highs; Nifty 3.3% off high).
+4 Waterfall: TOP-HEAVY (micro minus Nifty 3M -18.8, widest yet).
+5 Dispersion: NARROWEST (3.6% outperforming; 7 of 9 leaders have 4 or fewer companies).
+6 Mean-reversion: PARTIAL (Paper, Retail Electronics, Agri Maize, Retail Vehicles, Credit Rating turning; 3Y/5Y industry N/A).
+
+### Active recommendations (score next edition)
+- ACTIONABLE: Diversified Auto Components (promoter-selling flag), Bearings, Engineering Light General (narrow, 5 cos).
+- WATCH: Pharma Formulations (holding), Hospitals (downgraded, Gate 1 fails), E-Com Food (2 cos), Pharma API, REITs (rates headwind).
+- FADING/FAIL/AVOID: Aerospace & Defence Equipment (Gate 1 fails), Compressors and Services Others (Gate 2 fail), Private Banks (big four cracking: HDFC 55.5 -35, ICICI 61.5 -30.5 in 1M RS).
+- Stock ideas: bullish stealth Timken India, SKF India (Industrial), Suprajit Engineering, Shilpa Medicare (promoter/insolvency flags); bearish HAL, BEL, Zen Technologies, HDFC Bank, ICICI Bank; mean-reversion JK Paper, West Coast Paper, CARE Ratings.
+
+### Scorecard of Ed.#2 calls (this edition)
+Pharma Formulations + Hospitals HIT (Nifty Healthcare/Pharma/MidSmall Healthcare the only Outperforming indexes); Div. Auto Components HIT; Defence WATCH HIT (A&D Equip 1W -26.9); Private Banks AVOID HIT; Capital Markets Brokers HIT but Wealth Mgmt MISS (83.5, #3); E-Com/Compressors DEVELOPING; Chemicals Inorganic and IT-Enabled MISS. Stock picks 18 Dec to 1 Jan (Nifty -1.8%): bullish 0/4 up (Ingersoll -1.5, Deepak -1.4, Firstsource -5.2, Archean -5.6); bearish 3/4 fell (Federal -0.5, CUB -7.8, KVB -7.8, IDFC First +0.9); mean-reversion 0/3 up (KRN -8.1, Kirloskar Pneumatic -2.6, Elgi -6.7).
+
+### THE INVERSION
+- Ed.#2 triggers: bull NOT MET; bear NOT MET but close (>200D 37.0 < 40 met; Nifty 25,276 vs 25,144 trigger; near-lows 251 vs 300).
+- Next: caution falsified if >20D EMA > 50% AND weekly up:down 4% >= 2:1 AND near-lows < 200. Understated if Nifty close < 25,000 with >200D < 37%, or near-lows > 300.
+
+### Coverage gaps
+- Screenshots were the 3M RS grid: no 12Q industry-earnings rank (Gate 2 used Mcapital sector median latest-quarter profit YoY); Gate 3 used Nov-26 mutual-fund activity and Sep-26 shareholding. Concall slide carried from 16 Dec (17 days old, second carry; needs browser link). Tapetide quota exhausted: FII/DII and VIX taken from Mcapital and NSE live feeds. MTF and Nifty500 P/E are 16-18 Dec TipSheet prints.
+
 ## Edition #2: 2026-12-18
 Deck: reports/2026-12-18-ki-capital-weekly-pulse.html (+ .pdf). All 251 industries: reports/2026-12-18-industry-rs-251.csv (from the user's StockScans Market Scans RS 6M screenshots, de-duplicated by rank).
 

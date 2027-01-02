@@ -1,0 +1,252 @@
+rank,industry,companies,rs_score_3m,status
+1,CCTV Camera,2,90.6,Outperforming
+2,Auto Lighting,2,89.5,Outperforming
+3,Finance Capital Markets Wealth Management,4,83.5,Outperforming
+4,Glass lining Equipment,3,79.8,Outperforming
+5,New age Platform E Retail,7,76.7,Outperforming
+6,Industrial Explosives,4,76.3,Outperforming
+7,Diversified Auto Components,20,72.0,Outperforming
+8,Textiles,2,72.0,Outperforming
+9,Chemicals Fluorine,3,70.7,Outperforming
+10,Exchanges,4,67.6,Mid-band (Accumulating/Consolidating)
+11,Pharma Formulations,47,67.5,Mid-band (Accumulating/Consolidating)
+12,Engineering Light General,5,67.4,Mid-band (Accumulating/Consolidating)
+13,E Commerce Platform Food,2,66.5,Mid-band (Accumulating/Consolidating)
+14,Shipping Proxy,3,66.4,Mid-band (Accumulating/Consolidating)
+15,Hospitals,18,66.1,Mid-band (Accumulating/Consolidating)
+16,Pharma CRAMS,14,65.0,Mid-band (Accumulating/Consolidating)
+17,Bearings,8,63.8,Mid-band (Accumulating/Consolidating)
+18,Castings Steel and Alloy,3,63.7,Mid-band (Accumulating/Consolidating)
+19,Services Others,7,63.5,Mid-band (Accumulating/Consolidating)
+20,CNC Machines,3,62.4,Mid-band (Accumulating/Consolidating)
+21,Textiles Home Textile,5,59.0,Mid-band (Accumulating/Consolidating)
+22,Medical Equipment,5,58.8,Mid-band (Accumulating/Consolidating)
+23,Capital Goods EPC and Cranes,4,58.5,Mid-band (Accumulating/Consolidating)
+24,Engines,3,57.5,Mid-band (Accumulating/Consolidating)
+25,Realty Commercial,3,57.4,Mid-band (Accumulating/Consolidating)
+26,Computer Hardware,3,56.1,Mid-band (Accumulating/Consolidating)
+27,Real Estate Investment Trusts,4,55.9,Mid-band (Accumulating/Consolidating)
+28,Graphite Electrode,2,53.5,Mid-band (Accumulating/Consolidating)
+29,FMCG Dairy Products,8,53.3,Mid-band (Accumulating/Consolidating)
+30,Capital Markets RTA,2,52.5,Mid-band (Accumulating/Consolidating)
+31,Watches,3,52.4,Mid-band (Accumulating/Consolidating)
+32,Infra and Real Estate Investment Trust,8,52.2,Mid-band (Accumulating/Consolidating)
+33,Hotels,17,52.0,Mid-band (Accumulating/Consolidating)
+34,Pharma Distribution,4,50.7,Mid-band (Accumulating/Consolidating)
+35,Mattress,2,49.4,Mid-band (Accumulating/Consolidating)
+36,Aerospace and Defence Equipment,24,49.4,Mid-band (Accumulating/Consolidating)
+37,Pharma API,17,48.9,Mid-band (Accumulating/Consolidating)
+38,Electrical Equipment and HVDC,6,48.6,Mid-band (Accumulating/Consolidating)
+39,Auto Two Wheeler Parts,4,46.6,Mid-band (Accumulating/Consolidating)
+40,Castings Forgings and Fasteners,18,46.0,Mid-band (Accumulating/Consolidating)
+41,FMCG Snacks,3,44.7,Mid-band (Accumulating/Consolidating)
+42,Auto Axles,2,44.5,Mid-band (Accumulating/Consolidating)
+43,Auto Two and Three Wheelers,7,43.5,Mid-band (Accumulating/Consolidating)
+44,Retail Departmental Stores,3,43.1,Mid-band (Accumulating/Consolidating)
+45,Engineering R and D,8,41.9,Mid-band (Accumulating/Consolidating)
+46,Compressors,4,41.6,Mid-band (Accumulating/Consolidating)
+47,FMCG Animal and Poultry,4,40.6,Mid-band (Accumulating/Consolidating)
+48,Pharma Animal,3,40.5,Mid-band (Accumulating/Consolidating)
+49,NBFC Others,5,40.1,Mid-band (Accumulating/Consolidating)
+50,Auto Wheels,3,40.0,Mid-band (Accumulating/Consolidating)
+51,Pharma Others,6,39.6,Mid-band (Accumulating/Consolidating)
+52,Electronics Power Devices and Equipment,2,39.2,Mid-band (Accumulating/Consolidating)
+53,Auto Engine Parts,4,37.7,Mid-band (Accumulating/Consolidating)
+54,Music Licensing,2,36.2,Mid-band (Accumulating/Consolidating)
+55,Textiles Spinning,11,36.0,Mid-band (Accumulating/Consolidating)
+56,Realty National,7,35.5,Mid-band (Accumulating/Consolidating)
+57,Telecommunications Equipment,3,34.6,Mid-band (Accumulating/Consolidating)
+58,Pharma MNC Bulk Drugs,7,34.4,Mid-band (Accumulating/Consolidating)
+59,E Commerce Platform Travel,4,33.6,Mid-band (Accumulating/Consolidating)
+60,Refractories,6,32.7,Mid-band (Accumulating/Consolidating)
+61,IT Services,50,31.7,Mid-band (Accumulating/Consolidating)
+62,Hospitals and Medical Services,5,31.6,Mid-band (Accumulating/Consolidating)
+63,PSU Banks,13,31.1,Mid-band (Accumulating/Consolidating)
+64,Power Generation and Supply,2,31.0,Mid-band (Accumulating/Consolidating)
+65,Textiles Readymade Apparel,23,30.9,Mid-band (Accumulating/Consolidating)
+66,Textile Machinery,2,29.4,Underperforming
+67,Shunt Resistors,2,29.0,Underperforming
+68,Auto Bus and LCVs,4,28.7,Underperforming
+69,Cylinder,2,28.6,Underperforming
+70,Pharma Integrated,2,28.6,Underperforming
+71,Insurance Proxy,2,27.8,Underperforming
+72,Auto Two and Three Wheeler Parts,2,27.8,Underperforming
+73,Lab Grown Diamonds,3,27.5,Underperforming
+74,E Commerce Platform Utility,10,26.6,Underperforming
+75,Finance Non Life Insurance,4,26.5,Underperforming
+76,Auto Batteries,2,26.3,Underperforming
+77,Opalware,3,26.2,Underperforming
+78,Infrastructure Investment Trusts,6,25.4,Underperforming
+79,Amusement Parks,2,25.2,Underperforming
+80,Engineering Heavy General,3,25.2,Underperforming
+81,Private Banks,19,25.1,Underperforming
+82,FMCG Shrimp,2,25.0,Underperforming
+83,Technology Distribution,5,24.0,Underperforming
+84,Aluminium Proxies,3,23.9,Underperforming
+85,Paper,9,23.4,Underperforming
+86,Marine Port and Services,3,23.1,Underperforming
+87,EMS,12,22.6,Underperforming
+88,Seeds and Tissue Culture and Bio Technology,2,22.5,Underperforming
+89,Conglomerate Backed NBFC,9,22.1,Underperforming
+90,Diagnostic Services,9,22.1,Underperforming
+91,Travel Bags,2,21.8,Underperforming
+92,Textiles Processing and Texturising,3,21.6,Underperforming
+93,Packaging Films,3,21.2,Underperforming
+94,Packaging FMCG and Consumers,6,20.9,Underperforming
+95,Pumps,4,20.5,Underperforming
+96,Rubber Processing and Rubber Products,4,20.2,Underperforming
+97,Railways Kavach and Springs,4,19.8,Underperforming
+98,Construction Factories and Offices and Commercial,2,19.7,Underperforming
+99,Electric Equipment General,11,19.6,Underperforming
+100,Finance and Investments Others,25,19.6,Underperforming
+101,Tyres and Tubes,7,19.1,Underperforming
+102,Plastics Others,2,18.5,Underperforming
+103,Chemicals Organic,16,18.1,Underperforming
+104,Refineries,7,17.9,Underperforming
+105,Retail Electronics,3,17.4,Underperforming
+106,Facility Management,4,17.0,Underperforming
+107,Finance Insurance,7,16.8,Underperforming
+108,Infra Engineering General,7,16.6,Underperforming
+109,Agricultural Processing Maize,2,16.0,Underperforming
+110,Printing and Stationery,4,15.8,Underperforming
+111,Auto Four Wheelers,4,15.6,Underperforming
+112,Platform Education,3,14.8,Underperforming
+113,Credit Rating Agencies,3,14.7,Underperforming
+114,Plastics Plastic and Plastic Products,7,14.7,Underperforming
+115,Finance AMC,7,14.6,Underperforming
+116,Chemicals Inorganic,7,14.5,Underperforming
+117,Specialty Chemicals,34,14.5,Underperforming
+118,Finance Holding Company,19,14.4,Underperforming
+119,Steel Sponge Iron,2,14.2,Underperforming
+120,Air Transport Service,2,14.1,Underperforming
+121,Fertilisers,14,14.1,Underperforming
+122,Trading,29,13.6,Underperforming
+123,Diamond Gems and Jewellery,26,13.3,Underperforming
+124,Power Transmission and Equipment,3,13.3,Underperforming
+125,Finance Capital Markets Brokers,12,13.2,Underperforming
+126,Capital Goods Engineering Heavy,13,13.0,Underperforming
+127,Welding Equipment,3,13.0,Underperforming
+128,FMCG Personal Care,11,13.0,Underperforming
+129,Logistics,16,12.9,Underperforming
+130,Industrial Gas,4,12.8,Underperforming
+131,Plywood Boards and Laminates,5,12.8,Underperforming
+132,Dyes and Pigments,9,12.7,Underperforming
+133,Stainless Steel,4,12.7,Underperforming
+134,Gas Distribution,8,12.5,Underperforming
+135,Retail Vehicles,2,12.5,Underperforming
+136,Shipping,5,12.4,Underperforming
+137,Miscellaneous,27,12.0,Underperforming
+138,Glass and Glass Products,5,11.9,Underperforming
+139,Contraceptives and Protectives,2,11.8,Underperforming
+140,Realty Construction and Contracting,22,11.8,Underperforming
+141,Oil Exploration and Allied Services,3,11.4,Underperforming
+142,Inorganic Chemicals Caustic Soda and Soda Ash,5,11.1,Underperforming
+143,IT Enabled Services,11,11.0,Underperforming
+144,Carbon Black,3,10.9,Underperforming
+145,FMCG Processing Other,2,10.9,Underperforming
+146,Building Materials Paints,7,10.7,Underperforming
+147,Food Processing Rice,5,10.7,Underperforming
+148,DI Pipes and Saw Pipes,4,10.3,Underperforming
+149,Cigarettes and Tobacco Products,3,10.2,Underperforming
+150,Logistics Warehousing and Supply Chain,7,9.9,Underperforming
+151,Domestic Appliances,6,9.9,Underperforming
+152,FMCG Foods,6,9.9,Underperforming
+153,Small Finance Banks,8,9.8,Underperforming
+154,Consumer Electronics,12,9.7,Underperforming
+155,Pre Engineering Buildings,4,9.7,Underperforming
+156,Advertisement,3,9.7,Underperforming
+157,Capital Goods Electric General,18,9.6,Underperforming
+158,Data Centre,5,9.6,Underperforming
+159,Petrochemicals Polymers,7,9.5,Underperforming
+160,Alcoholic Beverages,15,9.5,Underperforming
+161,FMCG Contract Mfg,4,9.4,Underperforming
+162,Steel Products,15,9.4,Underperforming
+163,Diversified,13,9.0,Underperforming
+164,Sugar,18,8.6,Underperforming
+165,Finance Capital Markets,6,8.6,Underperforming
+166,Pesticides and Agrochemicals,20,8.3,Underperforming
+167,Textiles Composite Mills,2,8.3,Underperforming
+168,Finance Investment Bankers,4,8.2,Underperforming
+169,Footwear,5,8.1,Underperforming
+170,Textiles General,3,8.1,Underperforming
+171,IT Product Companies,10,7.9,Underperforming
+172,Textiles Manmade PFY and PSF,4,7.9,Underperforming
+173,Newspaper,3,7.8,Underperforming
+174,Power Generation and Distribution,21,7.7,Underperforming
+175,Auto Gears,6,7.7,Underperforming
+176,IT Enabled Services and BPO,6,7.6,Underperforming
+177,Steel,12,7.5,Underperforming
+178,Oil Drilling and Exploration,8,7.4,Underperforming
+179,Telecom Services,10,7.3,Underperforming
+180,Steel Tubes and Pipes,14,7.3,Underperforming
+181,Lubricants,4,7.2,Underperforming
+182,Capital Goods Transformers,13,7.1,Underperforming
+183,Water Treatment,4,7.1,Underperforming
+184,Engineering Turnkey Services,6,7.0,Underperforming
+185,Recycling,6,6.9,Underperforming
+186,Realty Regional,8,6.8,Underperforming
+187,Entertainment and Media,13,6.4,Underperforming
+188,Engineering General,2,6.3,Underperforming
+189,Mining and Minerals,13,6.2,Underperforming
+190,Quick Service Restaurant,7,6.1,Underperforming
+191,Construction Civil and Turnkey,13,6.1,Underperforming
+192,Infra Construction and Contracting,14,6.1,Underperforming
+193,Infra General,2,6.0,Underperforming
+194,Finance Housing,13,5.8,Underperforming
+195,Capital Goods Engineering General,3,5.8,Underperforming
+196,Cables Power,9,5.7,Underperforming
+197,Chemicals Others,4,5.5,Underperforming
+198,Finance and Investments Gold Loan,5,5.2,Underperforming
+199,Abrasives and Grinding Wheels,3,5.1,Underperforming
+200,Steel Wires,4,5.1,Underperforming
+201,Transmission Line Towers and Equipment,3,5.1,Underperforming
+202,IT Networking Equipment,2,4.8,Underperforming
+203,Finance PSU Lending,5,4.8,Underperforming
+204,FMCG Chocolate,2,4.7,Underperforming
+205,Geospatial,3,4.7,Underperforming
+206,Packaging BOPP,4,4.3,Underperforming
+207,Auto Transmission,2,4.1,Underperforming
+208,Capital Goods Gensets and Turbines,3,4.1,Underperforming
+209,Railways,9,4.0,Underperforming
+210,EPC,6,4.0,Underperforming
+211,Airport Restaurants and Lounges,2,4.0,Underperforming
+212,Finance and Investments CV Finance,4,3.9,Underperforming
+213,Cement,22,3.9,Underperforming
+214,Resorts,2,3.9,Underperforming
+215,Mining and Minerals Iron Ore,6,3.7,Underperforming
+216,Finance Investment and Others,3,3.6,Underperforming
+217,Cement Products,4,3.6,Underperforming
+218,Capital Goods Mining Equipment,3,3.6,Underperforming
+219,Petrochemicals Others,3,3.6,Underperforming
+220,Ceramics Tiles and Sanitaryware,5,3.5,Underperforming
+221,Electronics Equipment and Components,4,3.4,Underperforming
+222,Finance and Investments Microfinance,7,3.4,Underperforming
+223,Auto Ancillaries - Others,2,3.3,Underperforming
+224,Finance and Investments MSME Lending,5,3.3,Underperforming
+225,Realty CoWorking,5,3.2,Underperforming
+226,Electronics Others,3,3.1,Underperforming
+227,Metals,3,3.1,Underperforming
+228,Textiles Hosiery and Knitwear,4,3.1,Underperforming
+229,Construction Housing,2,3.0,Underperforming
+230,Cables Telecom,5,2.9,Underperforming
+231,FMCG Coffee,2,2.8,Underperforming
+232,Shipbuilding and Repairs,4,2.6,Underperforming
+233,Infra Power Generation and Distribution,3,2.6,Underperforming
+234,Auto Spare Parts Accessories,4,2.5,Underperforming
+235,Computer Education,3,2.5,Underperforming
+236,Building Materials Plastic Pipes,5,2.3,Underperforming
+237,Capital Goods Electrical Equipment,2,2.1,Underperforming
+238,Copper Wires,2,2.0,Underperforming
+239,Construction and Contracting,8,1.8,Underperforming
+240,Refrigeration,2,1.6,Underperforming
+241,Textiles Weaving,3,1.3,Underperforming
+242,Auto Tractors,2,1.3,Underperforming
+243,Automobiles LCVs and HCVs,2,1.3,Underperforming
+244,Aluminium,3,1.2,Underperforming
+245,Edible Oils Agro Processing,3,1.2,Underperforming
+246,Gensets,2,0.9,Underperforming
+247,Building Material USA,2,0.8,Underperforming
+248,Project Consultancy and Turnkey,3,0.8,Underperforming
+249,Solar EPC,5,0.7,Underperforming
+250,Solar Pumps,3,0.6,Underperforming
+251,Capital Goods Solar,5,0.4,Underperforming
